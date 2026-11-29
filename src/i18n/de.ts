@@ -598,9 +598,6 @@ export const de = {
       title: "Die Menschen hinter *medIQ lab.*",
       lead: "Hinter medIQ lab stehen die Medizinstudentinnen Faith und Hannah. Unterstützt werden sie von Daniela für Entspannung und Coaching und von Jessi für Social Media.",
     },
-    faceEyebrow: "Das Gesicht von medIQ lab",
-    teamEyebrow: "Dahinter",
-    teamTitle: "Das Team dahinter",
     leads: [
       { name: "Faith", role: "Gründerin & Medizinstudentin", file: "faith.jpg" },
       { name: "Hannah", role: "Gründerin & Medizinstudentin", file: "hannah.jpg" },

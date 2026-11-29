@@ -3,8 +3,7 @@ import { fill, localePath, type Locale } from "@/i18n/config";
 import { getDict, Rich } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
 import { PageIntro } from "@/components/ui/PageIntro";
-import { Section, SectionHeading } from "@/components/ui/Section";
-import { Reveal } from "@/components/ui/Reveal";
+import { Section } from "@/components/ui/Section";
 import { Stagger, StaggerItem } from "@/components/ui/Motion";
 import { CTABand } from "@/components/sections/CTABand";
 import { spotsLabel } from "./HomeView";
@@ -62,19 +61,9 @@ export function TeamView({ lang }: { lang: Locale }) {
     <>
       <PageIntro align="center" eyebrow={t.intro.eyebrow} title={<Rich text={t.intro.title} />} lead={t.intro.lead} />
 
-      {/* Gründerinnen / Gesicht von medIQ lab */}
+      {/* Ein Team in einem Raster: Gründerinnen zuerst, dann Coaching und Social Media */}
       <Section tone="paper" className="pt-4 sm:pt-6">
-        <Reveal>
-          <div className="mx-auto mb-10 max-w-2xl text-center">
-            <div className="flex justify-center">
-              <span className="eyebrow">
-                <span className="rule-copper" aria-hidden />
-                {t.faceEyebrow}
-              </span>
-            </div>
-          </div>
-        </Reveal>
-        <Stagger className="mx-auto grid max-w-2xl gap-5 sm:grid-cols-2">
+        <Stagger className="mx-auto grid max-w-2xl gap-5 sm:grid-cols-2 lg:max-w-6xl lg:grid-cols-4">
           {t.leads.map((m) => {
             const f = d.pageUeber.founders.find((x) => x.name === m.name);
             const details = f && {
@@ -89,15 +78,6 @@ export function TeamView({ lang }: { lang: Locale }) {
               </StaggerItem>
             );
           })}
-        </Stagger>
-      </Section>
-
-      {/* Erweitertes Team */}
-      <Section tone="sand">
-        <Reveal>
-          <SectionHeading center eyebrow={t.teamEyebrow} title={t.teamTitle} />
-        </Reveal>
-        <Stagger className="mx-auto mt-12 grid max-w-2xl gap-5 sm:grid-cols-2">
           {t.team.map((m) => (
             <StaggerItem key={m.name}>
               <TeamCard {...m} />

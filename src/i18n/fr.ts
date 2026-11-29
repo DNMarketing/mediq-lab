@@ -589,9 +589,6 @@ export const fr: Dict = {
       title: "Les personnes derrière *medIQ lab.*",
       lead: "Derrière medIQ lab, il y a Faith et Hannah, étudiantes en médecine. Daniela les soutient pour la relaxation et le coaching, et Jessi pour les réseaux sociaux.",
     },
-    faceEyebrow: "Le visage de medIQ lab",
-    teamEyebrow: "En coulisses",
-    teamTitle: "L'équipe derrière",
     leads: [
       { name: "Faith", role: "Fondatrice & étudiante en médecine", file: "faith.jpg" },
       { name: "Hannah", role: "Fondatrice & étudiante en médecine", file: "hannah.jpg" },
