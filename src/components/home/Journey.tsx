@@ -31,12 +31,12 @@ export function Journey({ lang, t, money }: { lang: Locale; t: Dict["journey"]; 
         <SectionHeading center eyebrow={t.eyebrow} title={<Rich text={t.title} />} subtitle={t.subtitle} />
       </Reveal>
 
-      <Stagger as="ol" gap={0.14} className="mx-auto mt-16 grid max-w-5xl gap-0 lg:grid-cols-3 lg:gap-8">
+      <Stagger as="ol" gap={0.14} className="mx-auto mt-16 grid max-w-5xl gap-0 lg:grid-cols-3 lg:gap-x-8">
         {t.steps.map((s, i) => {
           const meta = STEP_META[i];
           const last = i === t.steps.length - 1;
           return (
-            <StaggerItem as="li" key={s.title} className="relative flex gap-5 pb-12 last:pb-0 lg:block lg:pb-0">
+            <StaggerItem as="li" key={s.title} className="relative flex gap-5 pb-12 last:pb-0 lg:row-span-6 lg:grid lg:grid-rows-subgrid lg:gap-0 lg:pb-0">
               {/* Verbinder: Handy senkrecht, Desktop EKG-Kurve zum nächsten Schritt */}
               {!last && (
                 <>
@@ -67,9 +67,9 @@ export function Journey({ lang, t, money }: { lang: Locale; t: Dict["journey"]; 
                 </span>
               </div>
 
-              {/* Inhalt */}
-              <div className="min-w-0 lg:mt-7">
-                <div className="flex h-6 flex-wrap items-center gap-2.5">
+              {/* Inhalt: auf dem Desktop "contents", damit jede Zeile im gemeinsamen Raster liegt */}
+              <div className="min-w-0 lg:contents">
+                <div className="flex h-6 flex-wrap items-center gap-2.5 lg:mt-7">
                   <span className="step-num text-xs font-semibold uppercase tracking-[0.18em] text-copper-600">
                     {t.step} {i + 1}
                   </span>
@@ -81,11 +81,11 @@ export function Journey({ lang, t, money }: { lang: Locale; t: Dict["journey"]; 
                 </div>
                 <h3 className="mt-2 font-display text-2xl font-semibold leading-tight text-ink">{s.title}</h3>
                 <p className="mt-3 leading-relaxed text-ink-soft">{s.body}</p>
-                <p className="mt-4 inline-flex items-center gap-2 rounded-card bg-paper-light px-3 py-1.5 text-xs font-medium text-ink">
+                <p className="mt-4 inline-flex items-center gap-2 self-start justify-self-start rounded-card bg-paper-light px-3 py-1.5 text-xs font-medium text-ink">
                   <MedIcon name="check" className="h-3.5 w-3.5 text-teal-600" strokeWidth={2.2} />
                   {fill(s.meta, money)}
                 </p>
-                <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
+                <div className="mt-5 flex flex-wrap content-start gap-x-5 gap-y-2">
                   <a href={meta.link === "skool" ? SKOOL_URL : cal.info} target="_blank" rel="noopener noreferrer" className={cn(link, "text-petrol-700 hover:text-copper-600")}>
                     {s.cta}
                     <MedIcon name="arrowRight" className="h-4 w-4" />
