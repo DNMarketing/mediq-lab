@@ -583,11 +583,11 @@ export const en: Dict = {
   pageTeam: {
     title: "Team: founders Faith and Hannah",
     description:
-      "Founders Faith and Hannah, coach Daniela, and Jessi and Lisi from the social media team: meet the people behind medIQ lab and who does what.",
+      "Founders Faith and Hannah, coach Daniela, and Jessi from the social media team: meet the people behind medIQ lab and who does what.",
     intro: {
       eyebrow: "The team",
       title: "The people behind *medIQ lab.*",
-      lead: "Behind medIQ lab are medical students Faith and Hannah. They're supported by Daniela for relaxation and coaching, and by Jessi and Lisi for social media.",
+      lead: "Behind medIQ lab are medical students Faith and Hannah. They're supported by Daniela for relaxation and coaching, and by Jessi for social media.",
     },
     faceEyebrow: "The face of medIQ lab",
     teamEyebrow: "Behind the scenes",
@@ -599,7 +599,6 @@ export const en: Dict = {
     team: [
       { name: "Daniela", role: "Heilpraktikerin (licensed non-medical practitioner in Germany), relaxation therapist, life & business coach", file: "daniela.jpg" },
       { name: "Jessi", role: "Social media", file: "jessi.jpg" },
-      { name: "Lisi", role: "Social media", file: "lisi.jpg" },
     ],
     cta: {
       eyebrow: "Get to know us",

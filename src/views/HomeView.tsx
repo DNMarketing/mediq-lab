@@ -39,6 +39,7 @@ export function HomeView({ lang }: { lang: Locale }) {
       <JsonLd data={homeGraph(lang)} />
       {/* Reihenfolge (Entwurf Nov. 2026): Aufhänger, Problem, Faith & Hannah, Ablauf, App, Community, Methode, Preis */}
       <Hero
+        lang={lang}
         t={d.hero}
         money={d.money}
         common={d.common}
@@ -47,7 +48,7 @@ export function HomeView({ lang }: { lang: Locale }) {
       />
       <ProblemTeaser lang={lang} t={d.problemTeaser} money={d.money} />
       <FoundersIntro lang={lang} t={d.homeFounders} video={d.video} founders={d.pageUeber.founders} labels={d.pageUeber.labels} />
-      <Journey t={d.journey} money={d.money} />
+      <Journey lang={lang} t={d.journey} money={d.money} />
       <AppShowcase lang={lang} t={d.appShowcase} />
       <CommunityShowcase t={d.communityShowcase} />
       <MethodTeaser lang={lang} t={d.methodTeaser} pillars={d.pillars} />

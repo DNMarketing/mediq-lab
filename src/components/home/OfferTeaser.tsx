@@ -1,4 +1,4 @@
-import { CAL_LERNPLAN_URL, SKOOL_URL } from "@/lib/config";
+import { calLinks, SKOOL_URL } from "@/lib/config";
 import { fill, localeHref, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { Section, SectionHeading } from "../ui/Section";
@@ -63,7 +63,7 @@ export function OfferTeaser({ lang, t, money, join }: { lang: Locale; t: Dict["o
         <p className="mx-auto mt-6 flex max-w-3xl flex-col items-center justify-center gap-x-3 gap-y-1 text-center text-sm text-ink-soft sm:flex-row">
           <span>{fill(t.extra, money)}</span>
           <a
-            href={CAL_LERNPLAN_URL}
+            href={calLinks(lang).lernplan}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 font-medium text-petrol-700 underline decoration-copper-500/50 underline-offset-4 transition-colors hover:text-copper-600"

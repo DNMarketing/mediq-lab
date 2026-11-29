@@ -37,9 +37,25 @@ export const PRICING = {
  */
 export const APP_URL = "https://app.mediq-lab.de";
 
-/** Cal.com-Termine (lt. Kunde, 13.11.2026). Infogespräch kostenlos, Lernplan 49 €. */
-export const CAL_INFO_URL = "https://cal.com/hannah-schlenker-rblxpn/individuelles-infogesprach";
-export const CAL_LERNPLAN_URL = "https://cal.com/hannah-schlenker-rblxpn/lernplan";
+/** Cal.com-Termine je Sprache. Infogespräch kostenlos, Lernplan 49 €. */
+export type CalLinks = { info: string; lernplan: string };
+
+/** Deutsche Termine (lt. Kunde, E-Mail vom 13.11.2026). */
+const CAL_DE: CalLinks = {
+  info: "https://cal.com/hannah-schlenker-rblxpn/individuelles-infogesprach",
+  lernplan: "https://cal.com/hannah-schlenker-rblxpn/lernplan",
+};
+
+/**
+ * Englische Termine für EN, FR und IT (wie das englische Video).
+ * Links lt. Kunde verschickt, liegen uns aber noch nicht vor (Stand 29.11.2026):
+ * bis dahin `null` = die deutschen Termine.
+ */
+const CAL_EN: CalLinks | null = null;
+
+export function calLinks(lang: string): CalLinks {
+  return lang === "de" ? CAL_DE : (CAL_EN ?? CAL_DE);
+}
 
 /**
  * Verknappungs-Hinweis (Pill im Hero und im Abschluss-CTA), lt. Kunde gewünscht.

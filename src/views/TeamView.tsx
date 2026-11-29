@@ -97,7 +97,7 @@ export function TeamView({ lang }: { lang: Locale }) {
         <Reveal>
           <SectionHeading center eyebrow={t.teamEyebrow} title={t.teamTitle} />
         </Reveal>
-        <Stagger className="mx-auto mt-12 grid max-w-4xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <Stagger className="mx-auto mt-12 grid max-w-2xl gap-5 sm:grid-cols-2">
           {t.team.map((m) => (
             <StaggerItem key={m.name}>
               <TeamCard {...m} />

@@ -592,11 +592,11 @@ export const de = {
   pageTeam: {
     title: "Team: die Gründerinnen Faith und Hannah",
     description:
-      "Die Gründerinnen Faith und Hannah, Coach Daniela sowie Jessi und Lisi aus dem Social-Media-Team: wer bei medIQ lab welche Aufgabe hat.",
+      "Die Gründerinnen Faith und Hannah, Coach Daniela und Jessi aus dem Social-Media-Team: wer bei medIQ lab welche Aufgabe hat.",
     intro: {
       eyebrow: "Das Team",
       title: "Die Menschen hinter *medIQ lab.*",
-      lead: "Hinter medIQ lab stehen die Medizinstudentinnen Faith und Hannah. Unterstützt werden sie von Daniela für Entspannung und Coaching und von Jessi und Lisi für Social Media.",
+      lead: "Hinter medIQ lab stehen die Medizinstudentinnen Faith und Hannah. Unterstützt werden sie von Daniela für Entspannung und Coaching und von Jessi für Social Media.",
     },
     faceEyebrow: "Das Gesicht von medIQ lab",
     teamEyebrow: "Dahinter",
@@ -608,7 +608,6 @@ export const de = {
     team: [
       { name: "Daniela", role: "Heilpraktikerin, Entspannungstherapeutin, Life- & Businesscoach", file: "daniela.jpg" },
       { name: "Jessi", role: "Social Media", file: "jessi.jpg" },
-      { name: "Lisi", role: "Social Media", file: "lisi.jpg" },
     ],
     cta: {
       eyebrow: "Lern uns kennen",

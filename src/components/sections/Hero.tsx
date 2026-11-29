@@ -1,9 +1,9 @@
 "use client";
 
 import { m, useReducedMotion } from "framer-motion";
-import { CAL_INFO_URL, SKOOL_URL } from "@/lib/config";
+import { calLinks, SKOOL_URL } from "@/lib/config";
 import { FOUNDERS_PHOTO } from "@/lib/images";
-import { fill } from "@/i18n/config";
+import { fill, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { Rich } from "@/i18n/Rich";
 import { Container } from "../ui/Container";
@@ -21,12 +21,14 @@ type Founder = { name: string; year: string };
  * kostenloses Infogespräch (niedrige Schwelle) und direkt in die Community.
  */
 export function Hero({
+  lang,
   t,
   money,
   common,
   founders,
   spotsLabel,
 }: {
+  lang: Locale;
   t: Dict["hero"];
   money: Dict["money"];
   common: Dict["common"];
@@ -135,7 +137,7 @@ export function Hero({
             </m.p>
 
             <m.div variants={item} className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <CTAButton href={CAL_INFO_URL} size="lg">
+              <CTAButton href={calLinks(lang).info} size="lg">
                 {common.infoCall}
                 <MedIcon name="arrowRight" className="h-4 w-4" />
               </CTAButton>

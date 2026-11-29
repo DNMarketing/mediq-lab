@@ -1,6 +1,6 @@
-import { CAL_INFO_URL, CAL_LERNPLAN_URL, SKOOL_URL } from "@/lib/config";
+import { calLinks, SKOOL_URL } from "@/lib/config";
 import { cn } from "@/lib/cn";
-import { fill } from "@/i18n/config";
+import { fill, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { Rich } from "@/i18n/Rich";
 import { Section, SectionHeading } from "../ui/Section";
@@ -10,17 +10,18 @@ import { MedIcon, type IconName } from "../ui/MedIcon";
 import { EkgLine } from "../ui/EkgLine";
 
 /** Je Schritt: Icon, Link des Haupt-CTAs, optional (gestrichelt). Reihenfolge = journey.steps. */
-const STEP_META: { icon: IconName; href: string; optional: boolean }[] = [
-  { icon: "pulse", href: CAL_INFO_URL, optional: false },
-  { icon: "community", href: SKOOL_URL, optional: false },
-  { icon: "repeat", href: CAL_INFO_URL, optional: true },
+const STEP_META: { icon: IconName; link: "info" | "skool"; optional: boolean }[] = [
+  { icon: "pulse", link: "info", optional: false },
+  { icon: "community", link: "skool", optional: false },
+  { icon: "repeat", link: "info", optional: true },
 ];
 
 /**
  * Schritt-für-Schritt-Grafik: Statusanalyse → Workshops & Live-Events → monatliche
  * Check-ups (auf Wunsch). Desktop waagerecht mit EKG-Verbindern, Handy senkrecht.
  */
-export function Journey({ t, money }: { t: Dict["journey"]; money: Dict["money"] }) {
+export function Journey({ lang, t, money }: { lang: Locale; t: Dict["journey"]; money: Dict["money"] }) {
+  const cal = calLinks(lang);
   const link =
     "inline-flex items-center gap-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper-sand rounded-sm";
 
@@ -85,12 +86,12 @@ export function Journey({ t, money }: { t: Dict["journey"]; money: Dict["money"]
                   {fill(s.meta, money)}
                 </p>
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
-                  <a href={meta.href} target="_blank" rel="noopener noreferrer" className={cn(link, "text-petrol-700 hover:text-copper-600")}>
+                  <a href={meta.link === "skool" ? SKOOL_URL : cal.info} target="_blank" rel="noopener noreferrer" className={cn(link, "text-petrol-700 hover:text-copper-600")}>
                     {s.cta}
                     <MedIcon name="arrowRight" className="h-4 w-4" />
                   </a>
                   {i === 0 && (
-                    <a href={CAL_LERNPLAN_URL} target="_blank" rel="noopener noreferrer" className={cn(link, "text-ink-soft hover:text-copper-600")}>
+                    <a href={cal.lernplan} target="_blank" rel="noopener noreferrer" className={cn(link, "text-ink-soft hover:text-copper-600")}>
                       {t.lernplanCta}
                       <MedIcon name="arrowRight" className="h-4 w-4" />
                     </a>

@@ -1,4 +1,4 @@
-import { CAL_INFO_URL, CAL_LERNPLAN_URL, SKOOL_URL } from "@/lib/config";
+import { calLinks, SKOOL_URL } from "@/lib/config";
 import { fill, type Locale } from "@/i18n/config";
 import { getDict, Rich } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
@@ -19,10 +19,10 @@ export function shopMeta(lang: Locale) {
 }
 
 /** Je Termin-/Angebotskarte: Link und Icon. Reihenfolge = pageShop.services.items. */
-const SERVICE_META: { href: string; icon: IconName }[] = [
-  { href: CAL_INFO_URL, icon: "pulse" },
-  { href: CAL_LERNPLAN_URL, icon: "structure" },
-  { href: SKOOL_URL, icon: "community" },
+const SERVICE_META: { link: "info" | "lernplan" | "skool"; icon: IconName }[] = [
+  { link: "info", icon: "pulse" },
+  { link: "lernplan", icon: "structure" },
+  { link: "skool", icon: "community" },
 ];
 
 export function ShopView({ lang }: { lang: Locale }) {
@@ -53,7 +53,7 @@ export function ShopView({ lang }: { lang: Locale }) {
           {t.services.items.map((s, i) => (
             <StaggerItem key={s.title}>
               <a
-                href={SERVICE_META[i].href}
+                href={SERVICE_META[i].link === "skool" ? SKOOL_URL : calLinks(lang)[SERVICE_META[i].link]}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex h-full flex-col rounded-card border border-line bg-paper-light p-7 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-teal-400/40 hover:shadow-lift focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper-sand"
