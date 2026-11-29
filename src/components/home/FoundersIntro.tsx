@@ -32,21 +32,22 @@ export function FoundersIntro({
 }) {
   return (
     <Section id="kennenlernen" tone="light">
-      <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
-        <Reveal className="lg:col-span-5">
-          <VideoPlayer lang={lang} t={video} className="mx-auto max-w-[19rem]" />
+      {/* Handy: Überschrift → Video → Zitate. Desktop: Video links über beide Zeilen, Text rechts. */}
+      <div className="grid gap-10 lg:grid-cols-12 lg:gap-x-16 lg:gap-y-10">
+        <Reveal className="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:self-end">
+          <Eyebrow>{t.eyebrow}</Eyebrow>
+          <h2 className="mt-5 font-display text-[2.1rem] font-semibold leading-[1.08] tracking-[-0.018em] text-ink sm:text-[3rem]">
+            <Rich text={t.title} />
+          </h2>
+          <p className="mt-5 max-w-xl text-[1.05rem] leading-relaxed text-ink-soft">{t.lead}</p>
         </Reveal>
 
-        <div className="lg:col-span-7">
-          <Reveal>
-            <Eyebrow>{t.eyebrow}</Eyebrow>
-            <h2 className="mt-5 font-display text-[2.1rem] font-semibold leading-[1.08] tracking-[-0.018em] text-ink sm:text-[3rem]">
-              <Rich text={t.title} />
-            </h2>
-            <p className="mt-5 max-w-xl text-[1.05rem] leading-relaxed text-ink-soft">{t.lead}</p>
-          </Reveal>
+        <Reveal className="lg:col-span-5 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:self-center">
+          <VideoPlayer lang={lang} t={video} className="mx-auto max-w-[17rem] sm:max-w-[19rem]" />
+        </Reveal>
 
-          <Stagger className="mt-10 grid gap-5 sm:grid-cols-2">
+        <div className="lg:col-span-7 lg:col-start-6 lg:row-start-2 lg:self-start">
+          <Stagger className="grid gap-5 sm:grid-cols-2">
             {t.quotes.map((q) => {
               const f = founders.find((x) => x.name === q.name);
               return (

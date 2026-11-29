@@ -320,7 +320,7 @@ export function ProblemTeaser({ lang, t, money }: { lang: Locale; t: T; money: D
   ];
 
   return (
-    <section id="problem" className="relative overflow-hidden bg-petrol-900 py-24 text-paper-light sm:py-32">
+    <section id="problem" className="relative overflow-hidden bg-petrol-900 py-16 text-paper-light sm:py-32">
       <Container>
         <div className="max-w-3xl">
           <div className="eyebrow text-copper-300">
@@ -333,11 +333,11 @@ export function ProblemTeaser({ lang, t, money }: { lang: Locale; t: T; money: D
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-paper/70">{t.lead}</p>
         </div>
 
-        <ol className="mt-20 space-y-20 sm:mt-24 sm:space-y-28">
+        <ol className="mt-14 space-y-16 sm:mt-24 sm:space-y-28">
           {t.pains.map((p, i) => {
             const flip = i % 2 === 1;
             return (
-              <li key={p.title} className="grid items-center gap-8 lg:grid-cols-12 lg:gap-16">
+              <li key={p.title} className="grid items-center gap-6 sm:gap-8 lg:grid-cols-12 lg:gap-16">
                 <div className={cn("lg:col-span-5", flip && "lg:order-2")}>
                   <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-copper-300">
                     <span className="step-num">
@@ -352,7 +352,7 @@ export function ProblemTeaser({ lang, t, money }: { lang: Locale; t: T; money: D
                 </div>
 
                 <figure className={cn("lg:col-span-7", flip && "lg:order-1")}>
-                  <div className="rounded-[10px] border border-line-onDark bg-[#0E2E2A] p-5 sm:p-8">{figures[i]}</div>
+                  <div className="rounded-[10px] border border-line-onDark bg-[#0E2E2A] p-4 sm:p-8">{figures[i]}</div>
                   <figcaption className="mt-3 text-xs leading-relaxed text-paper/50">
                     <span className="font-semibold text-paper/70">
                       {t.figure} {i + 1}
@@ -366,7 +366,7 @@ export function ProblemTeaser({ lang, t, money }: { lang: Locale; t: T; money: D
         </ol>
 
         {/* Diagnose */}
-        <div className="mt-24 grid gap-8 border-t border-line-onDark pt-14 sm:mt-32 lg:grid-cols-12 lg:gap-16">
+        <div className="mt-16 grid gap-6 border-t border-line-onDark pt-10 sm:mt-32 sm:gap-8 sm:pt-14 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-3">
             <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-teal-300">
               <span className="flex h-9 w-9 items-center justify-center rounded-full border border-teal-300/50">
@@ -381,7 +381,7 @@ export function ProblemTeaser({ lang, t, money }: { lang: Locale; t: T; money: D
             </p>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-paper/70">{t.quoteSub}</p>
             <div className="mt-9">
-              <CTAButton href={localeHref(lang, "/methode")} variant="onDark" size="lg" external={false}>
+              <CTAButton href={localeHref(lang, "/methode")} variant="onDark" size="lg" external={false} className="w-full sm:w-auto">
                 {t.cta}
                 <MedIcon name="arrowRight" className="h-4 w-4" />
               </CTAButton>

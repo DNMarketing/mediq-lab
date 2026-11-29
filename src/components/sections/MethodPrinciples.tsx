@@ -12,7 +12,7 @@ import { Rich } from "@/i18n/Rich";
  */
 export function MethodPrinciples({ t, pillars }: { t: Dict["pageMethode"]["principles"]; pillars: Dict["pillars"] }) {
   return (
-    <section className="relative overflow-hidden bg-petrol-900 py-24 text-paper-light sm:py-32">
+    <section className="relative overflow-hidden bg-petrol-900 py-16 text-paper-light sm:py-32">
       <div className="glow-teal-bg pointer-events-none absolute -right-20 top-10 h-[640px] w-[640px]" aria-hidden />
       <div className="pointer-events-none absolute -right-24 top-1/2 hidden h-[560px] w-[560px] -translate-y-1/2 text-teal-400/15 lg:block" aria-hidden>
         <AnatomyBrain strokeWidth={1.4} />

@@ -2,9 +2,9 @@ import type { Dict } from "./de";
 
 export const fr: Dict = {
   money: {
-    monthly: "34,99 €",
-    lernplan: "49 €",
-    lost: "10 000 à 20 000 €",
+    monthly: "34,99\u00A0€",
+    lernplan: "49\u00A0€",
+    lost: "10 000 à 20 000\u00A0€",
   },
 
   meta: {

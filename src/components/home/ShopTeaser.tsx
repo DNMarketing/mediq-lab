@@ -11,7 +11,7 @@ import { GuideCover } from "../ui/GuideCover";
 export function ShopTeaser({ lang, t, product }: { lang: Locale; t: Dict["shopTeaser"]; product: Dict["pageShop"]["product"] }) {
   const edition = product.langs.find((l) => l.code.toLowerCase() === lang) ?? product.langs[lang === "de" ? 0 : 1];
   return (
-    <Section tone="light" className="py-20 sm:py-24">
+    <Section tone="light">
       <Reveal>
         <div className="mx-auto grid max-w-4xl items-center gap-10 rounded-card border border-line bg-paper p-7 shadow-soft sm:grid-cols-[minmax(0,13rem)_1fr] sm:gap-12 sm:p-10">
           <GuideCover word={edition.cover} code={edition.code} label={product.coverLabel} className="mx-auto w-44 sm:w-full" />

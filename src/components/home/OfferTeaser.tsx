@@ -66,7 +66,7 @@ export function OfferTeaser({ lang, t, money, join }: { lang: Locale; t: Dict["o
             href={calLinks(lang).lernplan}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 font-medium text-petrol-700 underline decoration-copper-500/50 underline-offset-4 transition-colors hover:text-copper-600"
+            className="inline-flex min-h-11 items-center gap-1.5 font-medium text-petrol-700 underline sm:min-h-0 decoration-copper-500/50 underline-offset-4 transition-colors hover:text-copper-600"
           >
             {t.extraCta}
             <MedIcon name="arrowRight" className="h-3.5 w-3.5" />

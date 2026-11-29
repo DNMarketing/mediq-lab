@@ -41,6 +41,14 @@ function BrowserFrame({ children, host }: { children: React.ReactNode; host: str
  * KI-Lernapp mit echten Screenshots: vier Funktionen als Tabs (Lernpfad,
  * KI-Erklärungen, Fehler-Arena, Fortschritt). Deutsche Screens auf /, englische sonst.
  */
+/** Bildausschnitt auf dem Handy (4:3): wo der Inhalt des Screenshots sitzt. */
+const SHOT_FOCUS: Record<(typeof APP_SHOTS)[number], string> = {
+  weltkarte: "50% 0%",
+  "ki-hilfe": "0% 0%",
+  "fehler-arena": "50% 0%",
+  statistik: "0% 0%",
+};
+
 export function AppShowcase({ lang, t }: { lang: Locale; t: Dict["appShowcase"] }) {
   const [active, setActive] = useState(0);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -70,7 +78,7 @@ export function AppShowcase({ lang, t }: { lang: Locale; t: Dict["appShowcase"] 
             role="tablist"
             aria-label={t.tabsLabel}
             aria-orientation="vertical"
-            className="-mx-4 flex snap-x gap-2 overflow-x-auto px-4 pb-1 lg:mx-0 lg:flex-col lg:gap-3 lg:overflow-visible lg:px-0"
+            className="grid grid-cols-2 gap-2 lg:flex lg:flex-col lg:gap-3"
           >
             {t.tabs.map((tab, i) => {
               const on = i === active;
@@ -89,8 +97,8 @@ export function AppShowcase({ lang, t }: { lang: Locale; t: Dict["appShowcase"] 
                   onClick={() => setActive(i)}
                   onKeyDown={(e) => onKey(e, i)}
                   className={cn(
-                    "group shrink-0 snap-start rounded-card border text-left transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper",
-                    "px-4 py-2.5 lg:px-5 lg:py-4",
+                    "group min-h-11 rounded-card border text-left transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper",
+                    "px-3.5 py-2.5 lg:px-5 lg:py-4",
                     on
                       ? "border-petrol-700/30 bg-paper-light shadow-soft"
                       : "border-line bg-transparent hover:border-line-strong hover:bg-paper-light/60",
@@ -130,7 +138,7 @@ export function AppShowcase({ lang, t }: { lang: Locale; t: Dict["appShowcase"] 
         <Reveal delay={0.1} className="lg:col-span-8">
           <div id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-tab-${active}`}>
             <BrowserFrame host={host}>
-              <div className="relative aspect-[1600/752] bg-paper">
+              <div className="relative aspect-[4/3] bg-paper sm:aspect-[1600/752]">
                 {APP_SHOTS.map((name, i) => (
                   <Picture
                     key={name}
@@ -141,6 +149,7 @@ export function AppShowcase({ lang, t }: { lang: Locale; t: Dict["appShowcase"] 
                     decoding="async"
                     width={1600}
                     height={752}
+                    style={{ objectPosition: SHOT_FOCUS[name] }}
                     className={cn(
                       "absolute inset-0 h-full w-full object-cover object-top transition-opacity duration-500",
                       i === active ? "opacity-100" : "opacity-0",

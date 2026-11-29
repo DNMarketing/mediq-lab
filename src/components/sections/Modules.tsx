@@ -87,7 +87,7 @@ export function Modules({
                     href={APP_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-petrol-700 transition-colors hover:text-copper-600"
+                    className="mt-1 inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-petrol-700 transition-colors hover:text-copper-600 sm:mt-3 sm:min-h-0"
                   >
                     {appCta}
                     <MedIcon name="arrowRight" className="h-3.5 w-3.5" />

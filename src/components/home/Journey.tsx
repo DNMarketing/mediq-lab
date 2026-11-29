@@ -23,7 +23,7 @@ const STEP_META: { icon: IconName; link: "info" | "skool"; optional: boolean }[]
 export function Journey({ lang, t, money }: { lang: Locale; t: Dict["journey"]; money: Dict["money"] }) {
   const cal = calLinks(lang);
   const link =
-    "inline-flex items-center gap-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper-sand rounded-sm";
+    "inline-flex min-h-11 items-center gap-2 text-sm font-medium transition-colors lg:min-h-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper-sand rounded-sm";
 
   return (
     <Section id="ablauf" tone="sand">
@@ -31,7 +31,7 @@ export function Journey({ lang, t, money }: { lang: Locale; t: Dict["journey"]; 
         <SectionHeading center eyebrow={t.eyebrow} title={<Rich text={t.title} />} subtitle={t.subtitle} />
       </Reveal>
 
-      <Stagger as="ol" gap={0.14} className="mx-auto mt-16 grid max-w-5xl gap-0 lg:grid-cols-3 lg:gap-x-8">
+      <Stagger as="ol" gap={0.14} className="mx-auto mt-12 grid max-w-5xl gap-0 sm:mt-16 lg:grid-cols-3 lg:gap-x-8">
         {t.steps.map((s, i) => {
           const meta = STEP_META[i];
           const last = i === t.steps.length - 1;
@@ -85,7 +85,7 @@ export function Journey({ lang, t, money }: { lang: Locale; t: Dict["journey"]; 
                   <MedIcon name="check" className="h-3.5 w-3.5 text-teal-600" strokeWidth={2.2} />
                   {fill(s.meta, money)}
                 </p>
-                <div className="mt-5 flex flex-wrap content-start gap-x-5 gap-y-2">
+                <div className="mt-3 flex flex-wrap content-start gap-x-5 lg:mt-5 lg:gap-y-2">
                   <a href={meta.link === "skool" ? SKOOL_URL : cal.info} target="_blank" rel="noopener noreferrer" className={cn(link, "text-petrol-700 hover:text-copper-600")}>
                     {s.cta}
                     <MedIcon name="arrowRight" className="h-4 w-4" />

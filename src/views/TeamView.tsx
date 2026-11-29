@@ -11,14 +11,14 @@ import { Picture } from "@/components/ui/Picture";
 
 type FounderDetails = { year: string; subjects: string[]; labels: { year: string; subjects: string; more: string }; href: string };
 
-function TeamCard({ name, role, file, details }: { name: string; role: string; file: string; details?: FounderDetails }) {
+function TeamCard({ name, role, file, details, eager }: { name: string; role: string; file: string; details?: FounderDetails; eager?: boolean }) {
   return (
     <figure className="group h-full overflow-hidden rounded-card border border-line bg-paper-light shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-teal-400/40 hover:shadow-lift">
       <div className="relative aspect-[4/5] overflow-hidden bg-paper-sand">
         <Picture
           src={img("team/" + file)}
           alt={`${name}, ${role}, medIQ lab`}
-          loading="lazy"
+          loading={eager ? "eager" : "lazy"}
           decoding="async"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
         />
@@ -39,7 +39,7 @@ function TeamCard({ name, role, file, details }: { name: string; role: string; f
                 <dd>{details.subjects.join(", ")}</dd>
               </div>
             </dl>
-            <a href={details.href} className="mt-3 inline-block text-sm font-medium text-copper-600 transition-colors hover:text-copper-500">
+            <a href={details.href} className="mt-1 inline-flex min-h-11 items-center text-sm font-medium text-copper-600 transition-colors hover:text-copper-500 md:mt-3 md:min-h-0">
               {details.labels.more} →
             </a>
           </>
@@ -74,7 +74,7 @@ export function TeamView({ lang }: { lang: Locale }) {
             };
             return (
               <StaggerItem key={m.name}>
-                <TeamCard {...m} details={details} />
+                <TeamCard {...m} details={details} eager />
               </StaggerItem>
             );
           })}

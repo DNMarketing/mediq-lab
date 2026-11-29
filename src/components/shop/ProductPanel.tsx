@@ -24,7 +24,7 @@ export function ProductPanel({ lang, t, w }: { lang: Locale; t: Dict["pageShop"]
       {/* Cover */}
       <div className="lg:col-span-5">
         <div className="lg:sticky lg:top-28">
-          <GuideCover word={edition.cover} code={edition.code} label={t.coverLabel} className="mx-auto w-full max-w-[19rem]" />
+          <GuideCover word={edition.cover} code={edition.code} label={t.coverLabel} className="mx-auto w-full max-w-[15rem] sm:max-w-[19rem]" />
         </div>
       </div>
 

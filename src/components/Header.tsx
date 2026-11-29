@@ -75,7 +75,7 @@ export function Header({
       )}
     >
       <Container className="flex h-[72px] items-center justify-between">
-        <Link href={localeHref(lang, "/")} className="flex items-center" title={common.toHome}>
+        <Link href={localeHref(lang, "/")} className="flex items-center py-2" title={common.toHome}>
           <Logo />
         </Link>
 
@@ -137,7 +137,7 @@ export function Header({
                 href={localeHref(lang, link.path)}
                 aria-current={isActive(link.path) ? "page" : undefined}
                 className={cn(
-                  "rounded-card px-3 py-2.5 text-sm transition-colors hover:bg-paper-sand hover:text-petrol-700",
+                  "rounded-card px-3 py-3 text-[15px] transition-colors hover:bg-paper-sand hover:text-petrol-700",
                   isActive(link.path) ? "bg-paper-sand text-petrol-700" : "text-ink-soft",
                 )}
               >
@@ -146,7 +146,7 @@ export function Header({
             ))}
             <AppLink
               label={nav.app}
-              className="inline-flex items-center gap-1.5 rounded-card px-3 py-2.5 text-sm text-ink-soft transition-colors hover:bg-paper-sand hover:text-petrol-700"
+              className="inline-flex items-center gap-1.5 rounded-card px-3 py-3 text-[15px] text-ink-soft transition-colors hover:bg-paper-sand hover:text-petrol-700"
             />
             <div className="mt-3 border-t border-line px-3 pt-4">
               <LanguageSwitcher lang={lang} label={common.language} variant="chips" fixedPath={langPath} />
