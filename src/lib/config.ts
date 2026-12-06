@@ -40,18 +40,18 @@ export const APP_URL = "https://app.mediq-lab.de";
 /** Cal.com-Termine je Sprache. Infogespräch kostenlos, Lernplan 49 €. */
 export type CalLinks = { info: string; lernplan: string };
 
-/** Deutsche Termine (lt. Kunde, E-Mail vom 13.11.2026). */
+/** Deutsche Termine. Seit Dezember 2026 auf dem Konto hannah-faith-mediqlab,
+ *  das alte Konto hannah-schlenker-rblxpn gibt es nicht mehr (404, geprüft 06.12.2026). */
 const CAL_DE: CalLinks = {
-  info: "https://cal.com/hannah-schlenker-rblxpn/individuelles-infogesprach",
-  lernplan: "https://cal.com/hannah-schlenker-rblxpn/lernplan",
+  info: "https://cal.com/hannah-faith-mediqlab/individuelles-infogesprach",
+  lernplan: "https://cal.com/hannah-faith-mediqlab/lernplan",
 };
 
-/**
- * Englische Termine für EN, FR und IT (wie das englische Video).
- * Links lt. Kunde verschickt, liegen uns aber noch nicht vor (Stand 29.11.2026):
- * bis dahin `null` = die deutschen Termine.
- */
-const CAL_EN: CalLinks | null = null;
+/** Englische Termine für EN, FR und IT (wie das englische Video), lt. Kunde 06.12.2026. */
+const CAL_EN: CalLinks | null = {
+  info: "https://cal.com/hannah-faith-mediqlab/infomeeting",
+  lernplan: "https://cal.com/hannah-faith-mediqlab/study-planning",
+};
 
 export function calLinks(lang: string): CalLinks {
   return lang === "de" ? CAL_DE : (CAL_EN ?? CAL_DE);
