@@ -5,9 +5,10 @@ import { Section, SectionHeading } from "../ui/Section";
 import { Reveal } from "../ui/Reveal";
 import { CTAButton } from "../ui/CTAButton";
 import { MedIcon } from "../ui/MedIcon";
+import { KaufHinweis } from "../ui/KaufHinweis";
 
 /** Kompakte Angebots-Section auf der Startseite: Mitgliedschaft im Monat, optional Lernplan. */
-export function OfferTeaser({ lang, t, money, join }: { lang: Locale; t: Dict["offer"]; money: Dict["money"]; join: string }) {
+export function OfferTeaser({ lang, t, money, join, hinweis }: { lang: Locale; t: Dict["offer"]; money: Dict["money"]; join: string; hinweis: Dict["kaufHinweis"] }) {
   return (
     <Section tone="sand">
       <Reveal>
@@ -56,6 +57,7 @@ export function OfferTeaser({ lang, t, money, join }: { lang: Locale; t: Dict["o
             </CTAButton>
           </div>
           <p className="relative mt-4 text-center text-xs text-paper/60">{t.note}</p>
+          <KaufHinweis lang={lang} t={hinweis} className="relative mt-2" />
         </div>
       </Reveal>
 

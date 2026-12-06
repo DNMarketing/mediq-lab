@@ -872,4 +872,13 @@ export const it: Dict = {
     widerrufsbelehrung: "Informativa sul diritto di recesso",
     notice: "Questa pagina è fornita in tedesco, lingua della sede legale della società che gestisce il sito.",
   },
+
+  /** Hinweis unter den Kauf-Buttons (Preis-Karten): AGB und Widerrufsbelehrung vor dem Kauf */
+  kaufHinweis: {
+    a1: "All'acquisto si applicano le nostre ",
+    agb: "condizioni generali",
+    a2: ". Diritto di recesso: ",
+    wr: "informativa sul recesso",
+    a3: ".",
+  },
 };

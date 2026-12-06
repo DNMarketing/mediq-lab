@@ -7,9 +7,11 @@ import { Reveal } from "../ui/Reveal";
 import { CTAButton } from "../ui/CTAButton";
 import { MedIcon } from "../ui/MedIcon";
 import { EditorialImage } from "../ui/EditorialImage";
+import { KaufHinweis } from "../ui/KaufHinweis";
+import type { Locale } from "@/i18n/config";
 
-/** Ein Produkt, alles inklusive (Mitgliedschaft, monatlich über Skool). */
-export function Pricing({ t, money, join }: { t: Dict["pageProgramm"]["pricing"]; money: Dict["money"]; join: string }) {
+/** Ein Produkt, alles inklusive (Mitgliedschaft, monatlich über Stripe). */
+export function Pricing({ lang, t, money, join, hinweis }: { lang: Locale; t: Dict["pageProgramm"]["pricing"]; money: Dict["money"]; join: string; hinweis: Dict["kaufHinweis"] }) {
   return (
     <Section id="zugang" tone="light">
       <Reveal>
@@ -59,6 +61,7 @@ export function Pricing({ t, money, join }: { t: Dict["pageProgramm"]["pricing"]
               <MedIcon name="arrowRight" className="h-4 w-4" />
             </CTAButton>
             <p className="mt-3 text-center text-xs text-paper/70">{t.ctaNote}</p>
+            <KaufHinweis lang={lang} t={hinweis} className="mt-2" />
           </div>
         </div>
       </Reveal>

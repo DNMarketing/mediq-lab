@@ -882,6 +882,15 @@ export const de = {
     /** Hinweis auf nicht-deutschen Seiten (Rechtstexte bleiben Deutsch). Für de leer. */
     notice: "",
   },
+
+  /** Hinweis unter den Kauf-Buttons (Preis-Karten): AGB und Widerrufsbelehrung vor dem Kauf */
+  kaufHinweis: {
+    a1: "Mit dem Kauf gelten unsere ",
+    agb: "AGB",
+    a2: ". Infos zum Widerrufsrecht: ",
+    wr: "Widerrufsbelehrung",
+    a3: ".",
+  },
 };
 
 export type Dict = typeof de;

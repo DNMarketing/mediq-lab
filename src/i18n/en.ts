@@ -872,4 +872,13 @@ export const en: Dict = {
     widerrufsbelehrung: "Right of withdrawal",
     notice: "This page is provided in German, the language of the operating company's legal seat.",
   },
+
+  /** Hinweis unter den Kauf-Buttons (Preis-Karten): AGB und Widerrufsbelehrung vor dem Kauf */
+  kaufHinweis: {
+    a1: "Our ",
+    agb: "terms and conditions",
+    a2: " apply to your purchase. Right of withdrawal: ",
+    wr: "withdrawal policy",
+    a3: ".",
+  },
 };
