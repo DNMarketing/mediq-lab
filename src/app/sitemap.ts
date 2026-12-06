@@ -9,7 +9,7 @@ export const dynamic = "force-static";
  * Kein lastmod: ein Build-Datum ohne inhaltliche Änderung ist kein verlässliches Signal (Google ignoriert es dann).
  * changefreq und priority wertet Google nicht aus.
  */
-const ROUTES = ["/", "/programm", "/methode", "/ueber", "/team", "/faq", "/kontakt", "/kuendigen"];
+const ROUTES = ["/", "/programm", "/methode", "/ueber", "/team", "/faq", "/kontakt", "/kuendigen", "/widerrufen"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return ROUTES.flatMap((path) =>

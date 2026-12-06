@@ -4,6 +4,8 @@ import { pageMetadata } from "@/lib/seo";
 import { LegalShell } from "@/components/LegalShell";
 import { Erecht24Seal } from "@/components/ui/Erecht24Seal";
 import { DATENSCHUTZ_HTML } from "@/lib/datenschutz-content";
+import { AGB_HTML } from "@/lib/agb-content";
+import { WIDERRUF_HTML } from "@/lib/widerruf-content";
 
 export function impressumMeta(lang: Locale) {
   return pageMetadata(lang, "/impressum", { title: getDict(lang).legal.impressum, noindex: true });
@@ -11,6 +13,34 @@ export function impressumMeta(lang: Locale) {
 
 export function datenschutzMeta(lang: Locale) {
   return pageMetadata(lang, "/datenschutz", { title: getDict(lang).legal.datenschutz, noindex: true });
+}
+
+export function agbMeta(lang: Locale) {
+  return pageMetadata(lang, "/agb", { title: getDict(lang).legal.agb, noindex: true });
+}
+
+export function widerrufsbelehrungMeta(lang: Locale) {
+  return pageMetadata(lang, "/widerrufsbelehrung", { title: getDict(lang).legal.widerrufsbelehrung, noindex: true });
+}
+
+/** AGB: 1:1 aus dem eRecht24-Generator (lib/agb-content.ts). */
+export function AgbView({ lang }: { lang: Locale }) {
+  const t = getDict(lang).legal;
+  return (
+    <LegalShell title={t.agb} notice={t.notice}>
+      <div dangerouslySetInnerHTML={{ __html: AGB_HTML }} />
+    </LegalShell>
+  );
+}
+
+/** Widerrufsbelehrung mit Muster-Widerrufsformular: 1:1 aus dem eRecht24-Generator (lib/widerruf-content.ts). */
+export function WiderrufsbelehrungView({ lang }: { lang: Locale }) {
+  const t = getDict(lang).legal;
+  return (
+    <LegalShell title={t.widerrufsbelehrung} notice={t.notice}>
+      <div dangerouslySetInnerHTML={{ __html: WIDERRUF_HTML }} />
+    </LegalShell>
+  );
 }
 
 /** Impressum: Pflichtangaben lt. Kunde (wörtlich), in allen Sprachen Deutsch. */

@@ -84,9 +84,18 @@ export function Footer({
             <Link href={localeHref(lang, "/datenschutz")} className={link}>
               {t.datenschutz}
             </Link>
-            {/* Kündigungsbutton nach § 312k BGB: auf jeder Seite gut sichtbar */}
+            <Link href={localeHref(lang, "/agb")} className={link}>
+              {t.agb}
+            </Link>
+            <Link href={localeHref(lang, "/widerrufsbelehrung")} className={link}>
+              {t.widerrufsbelehrung}
+            </Link>
+            {/* Kündigungsbutton (§ 312k BGB) und Widerrufsbutton (seit 19.06.2026): auf jeder Seite gut sichtbar */}
             <Link href={localeHref(lang, "/kuendigen")} className="inline-flex min-h-11 items-center text-sm font-semibold text-petrol-700 underline underline-offset-4 transition-colors hover:text-copper-600 md:min-h-0">
               {t.cancel}
+            </Link>
+            <Link href={localeHref(lang, "/widerrufen")} className="inline-flex min-h-11 items-center text-sm font-semibold text-petrol-700 underline underline-offset-4 transition-colors hover:text-copper-600 md:min-h-0">
+              {t.withdraw}
             </Link>
           </nav>
         </div>
