@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { APP_URL, INSTAGRAM_URL, SKOOL_URL } from "@/lib/config";
+import { APP_URL, INSTAGRAM_URL, JOIN_URL } from "@/lib/config";
 import { LOCALES, LOCALE_NAMES, localeHref, localePath, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { Container } from "./ui/Container";
@@ -62,7 +62,7 @@ export function Footer({
 
           <nav aria-label={t.start} className="flex flex-col md:gap-3">
             <p className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-ink-mute md:mb-1">{t.start}</p>
-            <a href={SKOOL_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm font-medium text-copper-600 transition-colors hover:text-copper-500 md:min-h-0">
+            <a href={JOIN_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm font-medium text-copper-600 transition-colors hover:text-copper-500 md:min-h-0">
               {t.joinCommunity}
             </a>
             <Link href={localeHref(lang, "/programm")} className={link}>
@@ -83,6 +83,10 @@ export function Footer({
             </Link>
             <Link href={localeHref(lang, "/datenschutz")} className={link}>
               {t.datenschutz}
+            </Link>
+            {/* Kündigungsbutton nach § 312k BGB: auf jeder Seite gut sichtbar */}
+            <Link href={localeHref(lang, "/kuendigen")} className="inline-flex min-h-11 items-center text-sm font-semibold text-petrol-700 underline underline-offset-4 transition-colors hover:text-copper-600 md:min-h-0">
+              {t.cancel}
             </Link>
           </nav>
         </div>

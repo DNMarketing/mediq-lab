@@ -1,4 +1,4 @@
-import { calLinks, SKOOL_URL } from "@/lib/config";
+import { calLinks, JOIN_URL } from "@/lib/config";
 import { fill, localeHref, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { Section, SectionHeading } from "../ui/Section";
@@ -47,7 +47,7 @@ export function OfferTeaser({ lang, t, money, join }: { lang: Locale; t: Dict["o
           </ul>
 
           <div className="relative mt-8 flex flex-col gap-3 sm:flex-row">
-            <CTAButton href={SKOOL_URL} variant="onDark" size="lg" className="w-full sm:flex-1">
+            <CTAButton href={JOIN_URL} variant="onDark" size="lg" className="w-full sm:flex-1">
               {join}
               <MedIcon name="arrowRight" className="h-4 w-4" />
             </CTAButton>

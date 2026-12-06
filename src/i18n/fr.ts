@@ -53,6 +53,7 @@ export const fr: Dict = {
     legal: "Informations légales",
     impressum: "Mentions légales",
     datenschutz: "Confidentialité",
+    cancel: "Résilier un contrat ici",
     rights: "© 2026 medIQ lab. Tous droits réservés.",
     disclaimer: "medIQ lab ne remplace pas l'enseignement officiel de l'université. Les résultats varient d'une personne à l'autre.",
   },
@@ -61,7 +62,7 @@ export const fr: Dict = {
     eyebrow: "Faith & Hannah · fondatrices de medIQ lab",
     title: "Le système d'apprentissage pour la médecine\n*que nous aurions aimé avoir.*",
     lead: "Nous sommes Faith et Hannah, et nous étudions nous-mêmes la médecine, en 4e année. Chez medIQ lab, tu trouves ce qui nous a manqué au début : une méthode d'apprentissage, une stratégie d'examen, notre propre appli IA et une communauté qui te soutient. Que tu étudies en Allemagne ou ailleurs dans l'UE.",
-    note: "Appel découverte gratuit · communauté à {monthly} par mois via Skool",
+    note: "Appel découverte gratuit · communauté à {monthly} par mois",
     imgAlt: "Faith (à gauche) et Hannah (à droite), les fondatrices de medIQ lab, en blouse blanche avec un stéthoscope",
     videoCta: "Fais notre connaissance en vidéo",
   },
@@ -94,7 +95,7 @@ export const fr: Dict = {
       {
         title: "Ateliers & événements live",
         body: "Dans la communauté, tu mets ton plan en pratique : ateliers sur les stratégies d'apprentissage et la résilience, Study Together, quiz en direct et conférences de médecins invités. En live chaque semaine.",
-        meta: "{monthly} par mois via Skool",
+        meta: "{monthly} par mois",
         cta: "Vers la communauté",
       },
       {
@@ -263,7 +264,7 @@ export const fr: Dict = {
     badge: "Tout inclus",
     blurb: "La communauté et tous les ateliers, un seul prix par mois.",
     per: "/ mois",
-    billing: "Paiement mensuel, sécurisé via Skool.",
+    billing: "Paiement mensuel, sécurisé via Stripe.",
     included: [
       "Accès à la communauté sur Skool",
       "Série d'ateliers, environ 2× par semestre",
@@ -274,7 +275,7 @@ export const fr: Dict = {
       "Notre propre appli d'apprentissage IA",
     ],
     details: "Voir tous les détails",
-    note: "Inscription & paiement sécurisés via Skool · sans frais cachés",
+    note: "Paiement sécurisé via Stripe · sans frais cachés",
     extra: "En option : la création de ton planning de révision personnalisé, pour {lernplan}.",
     extraCta: "Réserver mon planning",
   },
@@ -293,7 +294,7 @@ export const fr: Dict = {
       },
       {
         q: "Comment se passent l'inscription et le paiement ?",
-        a: "Entièrement et en toute sécurité via Skool. Tu cliques sur un bouton, tu arrives dans la communauté medIQ lab et tu y souscris l'abonnement. Ce site ne traite aucun paiement.",
+        a: "En toute sécurité via Stripe. Tu cliques sur un bouton, tu paies par carte, Klarna ou un autre moyen de paiement et tu reçois aussitôt par e-mail ton invitation à la communauté medIQ lab sur Skool.",
       },
     ],
     all: "Toutes les questions & réponses",
@@ -303,7 +304,7 @@ export const fr: Dict = {
     eyebrow: "medIQ lab",
     title: "Apprends plus intelligemment dès aujourd'hui, *pas plus dur.*",
     subtitle: "Chaque semestre que tu sécurises maintenant, c'est du temps et de l'argent que tu ne perds pas. Rejoins la communauté medIQ lab et construis ton système d'apprentissage avec des ateliers, des événements live chaque semaine et des fiches.",
-    note: "Inscription & paiement sécurisés via Skool · {monthly} par mois, tout inclus · sans frais cachés",
+    note: "Paiement sécurisé via Stripe · {monthly} par mois, tout inclus · sans frais cachés",
     secondary: "Programme & tarifs",
   },
 
@@ -357,7 +358,7 @@ export const fr: Dict = {
         "Un prix, tout inclus :",
         "{monthly} par mois. La communauté et tous les ateliers sont inclus.",
         "En plus : séries vidéo, événements live hebdomadaires, conférences de médecins, simulations d'examen, téléchargements et appli IA.",
-        "L'inscription se fait en toute sécurité via Skool. En option, tu peux réserver la création de ton planning de révision personnalisé pour {lernplan}.",
+        "Le paiement se fait en toute sécurité via Stripe et tu reçois l'accès à la communauté par e-mail. En option, tu peux réserver la création de ton planning de révision personnalisé pour {lernplan}.",
       ],
       who: [
         "Pour les étudiants en médecine en Allemagne et dans l'UE, en université publique ou privée, du premier semestre jusqu'aux examens finaux.",
@@ -479,13 +480,13 @@ export const fr: Dict = {
     pricing: {
       eyebrow: "Comment rejoindre",
       title: "Un prix, tout inclus",
-      subtitle: "Un abonnement avec tout ce dont tu as besoin : communauté et tous les ateliers inclus. Inscription et paiement sécurisés via Skool.",
+      subtitle: "Un abonnement avec tout ce dont tu as besoin : communauté et tous les ateliers inclus. Paiement sécurisé via Stripe, la communauté elle-même est sur Skool.",
       imgAlt: "Groupe d'étudiants en discussion",
       badge: "Tout inclus",
       plan: "Abonnement",
       blurb: "Ton système complet, mois après mois. La communauté et tous les ateliers sont inclus.",
       per: "/ mois",
-      billing: "Paiement mensuel, sécurisé via Skool.",
+      billing: "Paiement mensuel, sécurisé via Stripe.",
       compare: "À titre de comparaison : un seul semestre perdu coûte vite bien plus en loyer, frais de vie et temps perdu. Dans une université privée ou à l'étranger, une année de redoublement coûte en outre vite {lost}. L'abonnement est rentabilisé dès qu'il t'épargne un seul semestre perdu.",
       included: [
         "Accès à la communauté medIQ lab sur Skool",
@@ -498,13 +499,13 @@ export const fr: Dict = {
         "Planificateur de semestre, fiches & guide d'examen",
         "Notre propre appli d'apprentissage IA",
       ],
-      ctaNote: "Mensuel · sécurisé via Skool · tout inclus",
-      note: "Remarque : tous les contenus, l'inscription et le paiement passent par Skool. Cette page t'informe et t'y redirige.",
+      ctaNote: "Mensuel · sécurisé via Stripe · tout inclus",
+      note: "Remarque : le paiement se fait en toute sécurité via Stripe. Tu reçois ensuite par e-mail ton invitation à la communauté sur Skool, où tu trouves tous les contenus.",
     },
     cta: {
       eyebrow: "Commencer",
       title: "Prêt ? *Alors rejoins la communauté.*",
-      subtitle: "Inscription, paiement et tous les contenus passent en toute sécurité par Skool. Cette page t'informe et t'y redirige.",
+      subtitle: "Le paiement se fait en toute sécurité via Stripe, ensuite tu trouves tous les contenus dans la communauté sur Skool.",
       secondary: "Des questions ? Voir la FAQ",
     },
   },
@@ -608,7 +609,7 @@ export const fr: Dict = {
   pageFaq: {
     title: "FAQ : coût, inscription et déroulement",
     description:
-      "Combien coûte medIQ lab, comment se passe l'inscription via Skool, s'il existe une réduction campus et si ça marche aussi quand on étudie en Allemagne.",
+      "Combien coûte medIQ lab, comment se passe l'inscription, s'il existe une réduction campus et si ça marche aussi quand on étudie en Allemagne.",
     intro: {
       eyebrow: "FAQ",
       title: "Questions fréquentes sur medIQ lab",
@@ -638,7 +639,7 @@ export const fr: Dict = {
       },
       {
         q: "Comment se passent l'inscription et le paiement ?",
-        a: "L'inscription et le paiement se font entièrement et en toute sécurité via Skool. Tu cliques sur l'un des boutons, tu arrives dans la communauté medIQ lab sur Skool et tu y souscris l'abonnement. Ce site ne traite aucun paiement.",
+        a: "Le paiement se fait en toute sécurité via Stripe. Tu cliques sur l'un des boutons, tu paies par carte, Klarna ou un autre moyen de paiement et tu reçois aussitôt par e-mail ton invitation à la communauté medIQ lab sur Skool.",
       },
     ],
     cta: {
@@ -664,7 +665,7 @@ export const fr: Dict = {
     },
     email: { title: "E-mail", body: "Tu préfères le classique ? Écris-nous directement." },
     booking: { title: "Réserver un appel", body: "Appel découverte gratuit, 30 minutes : nous regardons ensemble où tu en es et ce qui t’aiderait le plus.", cta: "Choisir un créneau" },
-    note: "Nous répondons généralement sous quelques jours ouvrés. Pour l'inscription et le paiement, tout passe directement par Skool, cette page ne traite aucun paiement.",
+    note: "Nous répondons généralement sous quelques jours ouvrés. Le paiement se fait en toute sécurité via Stripe et tu reçois l'accès à la communauté par e-mail.",
     form: {
       title: "Écris-nous",
       sub: "Nous te répondons personnellement.",
@@ -677,6 +678,46 @@ export const fr: Dict = {
       message: "Message",
       submit: "Envoyer le message",
       consent: "En envoyant ce formulaire, tu acceptes que tes données soient traitées pour répondre à ta demande (voir confidentialité).",
+    },
+  },
+
+  pageKuendigen: {
+    title: "Résilier un contrat ici",
+    description: "Résilie ton abonnement à la communauté medIQ lab ou à l'application d'apprentissage IA en ligne. Tu reçois une confirmation par e-mail.",
+    intro: {
+      eyebrow: "Résiliation",
+      title: "Résilier un contrat *ici.*",
+      lead: "Ici, tu peux résilier ton abonnement à la communauté medIQ lab ou à l'application d'apprentissage IA. Remplis les champs et clique sur « Résilier maintenant ». Nous te confirmons la réception par e-mail.",
+    },
+    form: {
+      title: "Ta résiliation",
+      honeypot: "Ne pas remplir :",
+      contract: "Quel contrat souhaites-tu résilier ?",
+      contractCommunity: "Communauté medIQ lab (abonnement)",
+      contractApp: "Application d'apprentissage IA medIQ lab (abonnement)",
+      name: "Prénom et nom",
+      email: "Adresse e-mail",
+      emailHint: "L'adresse utilisée lors de la souscription.",
+      type: "Type de résiliation",
+      typeOrdinary: "Résiliation ordinaire",
+      typeExtraordinary: "Résiliation extraordinaire",
+      reason: "Motif",
+      reasonHint: "Nécessaire uniquement pour une résiliation extraordinaire.",
+      date: "À quelle date ?",
+      dateNext: "À la prochaine date possible",
+      dateCustom: "À une date précise",
+      dateLabel: "Date",
+      submit: "Résilier maintenant",
+      note: "Après l'envoi, tu vois ta résiliation avec la date et l'heure et tu peux l'enregistrer. Nous t'envoyons l'accusé de réception à ton adresse e-mail.",
+    },
+    danke: {
+      title: "Nous avons bien reçu ta résiliation.",
+      lead: "Merci. Nous te confirmons aussi la réception par e-mail et te recontactons si quelque chose n'est pas clair.",
+      summary: "Tes informations",
+      received: "Reçue le",
+      print: "Enregistrer ou imprimer la confirmation",
+      back: "Retour à l'accueil",
+      empty: "Nous avons bien reçu ta résiliation. Tu recevras la confirmation avec toutes les informations par e-mail.",
     },
   },
 
@@ -749,7 +790,7 @@ export const fr: Dict = {
           cta: "Vers la communauté",
         },
       ],
-      note: "Tu réserves tes rendez-vous via Cal.com, l'abonnement passe par Skool.",
+      note: "Tu réserves tes rendez-vous via Cal.com, tu paies l'abonnement en toute sécurité via Stripe.",
     },
   },
 

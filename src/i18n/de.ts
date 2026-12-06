@@ -58,6 +58,7 @@ export const de = {
     legal: "Rechtliches",
     impressum: "Impressum",
     datenschutz: "Datenschutz",
+    cancel: "Verträge hier kündigen",
     rights: "© 2026 medIQ lab. Alle Rechte vorbehalten.",
     disclaimer: "medIQ lab ist kein Ersatz für offizielle Lehrveranstaltungen. Ergebnisse sind individuell.",
   },
@@ -67,7 +68,7 @@ export const de = {
     title: "Das Lernsystem fürs Medizinstudium,\n*das wir uns selbst gewünscht hätten.*",
     lead:
       "Wir sind Faith und Hannah und studieren selbst Medizin, im 4. Studienjahr. Bei medIQ lab bekommst du, was uns am Anfang gefehlt hat: Lernmethodik, Prüfungsstrategie, unsere eigene KI-Lernapp und eine Community, die dich trägt. Egal ob du in Deutschland oder im EU-Ausland studierst.",
-    note: "Infogespräch kostenlos · Community {monthly} im Monat über Skool",
+    note: "Infogespräch kostenlos · Community {monthly} im Monat",
     imgAlt: "Faith (links) und Hannah (rechts), die Gründerinnen von medIQ lab, im Arztkittel mit Stethoskop",
     videoCta: "Uns im Video kennenlernen",
   },
@@ -100,7 +101,7 @@ export const de = {
       {
         title: "Workshops & Live-Events",
         body: "In der Community setzt du deinen Plan um: Workshops zu Lernstrategien und Resilienz, Study Together, Live-Quiz und Gastvorträge von Ärztinnen und Ärzten. Jede Woche live.",
-        meta: "{monthly} im Monat über Skool",
+        meta: "{monthly} im Monat",
         cta: "Zur Community",
       },
       {
@@ -271,7 +272,7 @@ export const de = {
     badge: "Alles inklusive",
     blurb: "Community und alle Workshops, ein Preis im Monat.",
     per: "/ Monat",
-    billing: "Monatlich, sicher über Skool.",
+    billing: "Monatlich, sicher über Stripe.",
     included: [
       "Zugang zur Community auf Skool",
       "Workshop-Reihe, etwa 2× pro Semester",
@@ -282,7 +283,7 @@ export const de = {
       "Eigene KI-Lernapp",
     ],
     details: "Alle Details ansehen",
-    note: "Anmeldung & Zahlung sicher über Skool · keine versteckten Kosten",
+    note: "Zahlung sicher über Stripe · keine versteckten Kosten",
     extra: "Optional dazu: deine persönliche Lernplan-Erstellung für {lernplan}.",
     extraCta: "Lernplan buchen",
   },
@@ -301,7 +302,7 @@ export const de = {
       },
       {
         q: "Wie laufen Anmeldung und Zahlung ab?",
-        a: "Vollständig und sicher über Skool. Du klickst auf einen Button, landest in der medIQ lab Community und schließt dort die Mitgliedschaft ab. Diese Website wickelt keine Zahlung ab.",
+        a: "Sicher über Stripe. Du klickst auf einen Button, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool.",
       },
     ],
     all: "Alle Fragen & Antworten",
@@ -312,7 +313,7 @@ export const de = {
     title: "Lern ab heute klüger, *nicht härter.*",
     subtitle:
       "Jedes Semester, das du jetzt sicherst, ist Zeit und Geld, das du nicht verlierst. Tritt der medIQ lab Community bei und bau dein Lernsystem mit Workshops, wöchentlichen Live-Events und Lernzetteln auf.",
-    note: "Start & Zahlung sicher über Skool · {monthly} im Monat, alles inklusive · keine versteckten Kosten",
+    note: "Zahlung sicher über Stripe · {monthly} im Monat, alles inklusive · keine versteckten Kosten",
     secondary: "Programm & Preise",
   },
 
@@ -366,7 +367,7 @@ export const de = {
         "Ein Preis, alles drin:",
         "{monthly} im Monat. Community und alle Workshops sind enthalten.",
         "Dazu: Videoreihen, wöchentliche Live-Events, Gastvorträge von Ärzt:innen, Prüfungssimulationen, Downloads und KI-Lernapp.",
-        "Anmeldung läuft sicher über Skool. Optional gibt es die persönliche Lernplan-Erstellung für {lernplan}.",
+        "Die Zahlung läuft sicher über Stripe, den Zugang zur Community bekommst du per E-Mail. Optional gibt es die persönliche Lernplan-Erstellung für {lernplan}.",
       ],
       who: [
         "Für Medizinstudierende in Deutschland und im EU-Ausland, ob staatlich oder privat, vom ersten Semester bis zum Examen.",
@@ -488,13 +489,13 @@ export const de = {
     pricing: {
       eyebrow: "So kommst du rein",
       title: "Ein Preis, alles drin",
-      subtitle: "Eine Mitgliedschaft mit allem, was du brauchst: Community und alle Workshops inklusive. Anmeldung und Zahlung laufen sicher über Skool.",
+      subtitle: "Eine Mitgliedschaft mit allem, was du brauchst: Community und alle Workshops inklusive. Die Zahlung läuft sicher über Stripe, die Community findest du auf Skool.",
       imgAlt: "Lernende Gruppe im Gespräch",
       badge: "Alles inklusive",
       plan: "Mitgliedschaft",
       blurb: "Dein vollständiges System, Monat für Monat. Community und alle Workshops sind enthalten.",
       per: "/ Monat",
-      billing: "Monatlich, sicher über Skool.",
+      billing: "Monatlich, sicher über Stripe.",
       compare: "Zum Vergleich: Ein einziges verlorenes Semester kostet schnell ein Vielfaches an Miete, Lebenshaltung und verlorener Zeit. An Privat- und Auslands-Unis kostet ein Wiederholungsjahr außerdem schnell {lost}. Die Mitgliedschaft rechnet sich schon, wenn sie dir ein einziges verlorenes Semester erspart.",
       included: [
         "Zugang zur medIQ lab Community auf Skool",
@@ -507,13 +508,13 @@ export const de = {
         "Semesterplaner, Lernzettel & Klausur-Leitfaden",
         "Unsere eigene KI-Lernapp",
       ],
-      ctaNote: "Monatlich · sicher über Skool · alles inklusive",
-      note: "Hinweis: Alle Inhalte, Anmeldung und Zahlung laufen in Skool. Diese Seite informiert und leitet dich dorthin weiter.",
+      ctaNote: "Monatlich · sicher über Stripe · alles inklusive",
+      note: "Hinweis: Die Zahlung läuft sicher über Stripe. Danach bekommst du per E-Mail die Einladung in die Community auf Skool, dort findest du alle Inhalte.",
     },
     cta: {
       eyebrow: "Loslegen",
       title: "Bereit? *Dann rein in die Community.*",
-      subtitle: "Anmeldung, Zahlung und alle Inhalte laufen sicher über Skool. Diese Seite informiert dich und leitet dich dorthin weiter.",
+      subtitle: "Die Zahlung läuft sicher über Stripe, alle Inhalte findest du danach in der Community auf Skool.",
       secondary: "Offene Fragen? Zur FAQ",
     },
   },
@@ -617,7 +618,7 @@ export const de = {
   pageFaq: {
     title: "FAQ: Kosten, Anmeldung und Ablauf",
     description:
-      "Was medIQ lab kostet, wie die Anmeldung über Skool läuft, ob es einen Campus-Rabatt gibt und ob das auch in Deutschland passt: Antworten auf einen Blick.",
+      "Was medIQ lab kostet, wie die Anmeldung läuft, ob es einen Campus-Rabatt gibt und ob das auch in Deutschland passt: Antworten auf einen Blick.",
     intro: {
       eyebrow: "FAQ",
       title: "Was du noch wissen willst",
@@ -647,7 +648,7 @@ export const de = {
       },
       {
         q: "Wie laufen Anmeldung und Zahlung ab?",
-        a: "Anmeldung und Zahlung erfolgen vollständig und sicher über Skool. Du klickst auf einen der Buttons, landest in der medIQ lab Community auf Skool und schließt dort die Mitgliedschaft ab. Diese Website wickelt keine Zahlung ab.",
+        a: "Die Zahlung läuft sicher über Stripe. Du klickst auf einen der Buttons, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool.",
       },
     ],
     cta: {
@@ -673,7 +674,7 @@ export const de = {
     },
     email: { title: "E-Mail", body: "Lieber klassisch? Schreib uns direkt." },
     booking: { title: "Termin buchen", body: "Kostenloses Infogespräch, 30 Minuten: Wir schauen gemeinsam, wo du stehst und was dir weiterhilft.", cta: "Termin wählen" },
-    note: "Wir antworten in der Regel innerhalb weniger Werktage. Für Anmeldung und Zahlung geht es direkt über Skool, diese Seite wickelt keine Zahlung ab.",
+    note: "Wir antworten in der Regel innerhalb weniger Werktage. Die Zahlung läuft sicher über Stripe, den Zugang zur Community bekommst du danach per E-Mail.",
     form: {
       title: "Schreib uns",
       sub: "Wir melden uns persönlich zurück.",
@@ -686,6 +687,46 @@ export const de = {
       message: "Nachricht",
       submit: "Nachricht senden",
       consent: "Mit dem Absenden stimmst du der Verarbeitung deiner Angaben zur Bearbeitung deiner Anfrage zu (siehe Datenschutz).",
+    },
+  },
+
+  pageKuendigen: {
+    title: "Verträge hier kündigen",
+    description: "Kündige deine medIQ lab Mitgliedschaft oder dein Abo der KI-Lernapp direkt online. Du bekommst eine Eingangsbestätigung per E-Mail.",
+    intro: {
+      eyebrow: "Kündigung",
+      title: "Verträge hier *kündigen.*",
+      lead: "Hier kannst du deine Mitgliedschaft in der medIQ lab Community oder dein Abo der KI-Lernapp kündigen. Fülle die Felder aus und klicke auf „Jetzt kündigen“. Wir bestätigen dir den Eingang per E-Mail.",
+    },
+    form: {
+      title: "Deine Kündigung",
+      honeypot: "Nicht ausfüllen:",
+      contract: "Welchen Vertrag möchtest du kündigen?",
+      contractCommunity: "medIQ lab Community (Mitgliedschaft)",
+      contractApp: "medIQ lab KI-Lernapp (Abo)",
+      name: "Vor- und Nachname",
+      email: "E-Mail-Adresse",
+      emailHint: "Die Adresse, mit der du den Vertrag abgeschlossen hast.",
+      type: "Art der Kündigung",
+      typeOrdinary: "Ordentliche Kündigung",
+      typeExtraordinary: "Außerordentliche Kündigung",
+      reason: "Grund",
+      reasonHint: "Nur bei außerordentlicher Kündigung nötig.",
+      date: "Zu welchem Zeitpunkt?",
+      dateNext: "Zum nächstmöglichen Zeitpunkt",
+      dateCustom: "Zu einem bestimmten Datum",
+      dateLabel: "Datum",
+      submit: "Jetzt kündigen",
+      note: "Nach dem Absenden siehst du deine Kündigung mit Datum und Uhrzeit und kannst sie speichern. Die Eingangsbestätigung schicken wir dir an deine E-Mail-Adresse.",
+    },
+    danke: {
+      title: "Deine Kündigung ist bei uns eingegangen.",
+      lead: "Danke. Wir bestätigen dir den Eingang zusätzlich per E-Mail und melden uns, falls etwas unklar ist.",
+      summary: "Deine Angaben",
+      received: "Eingegangen am",
+      print: "Bestätigung speichern oder drucken",
+      back: "Zur Startseite",
+      empty: "Deine Kündigung ist eingegangen. Die Bestätigung mit allen Angaben bekommst du per E-Mail.",
     },
   },
 
@@ -758,7 +799,7 @@ export const de = {
           cta: "Zur Community",
         },
       ],
-      note: "Termine buchst du über Cal.com, die Mitgliedschaft läuft über Skool.",
+      note: "Termine buchst du über Cal.com, die Mitgliedschaft zahlst du sicher über Stripe.",
     },
   },
 

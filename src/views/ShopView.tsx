@@ -1,4 +1,4 @@
-import { calLinks, SKOOL_URL } from "@/lib/config";
+import { calLinks, JOIN_URL } from "@/lib/config";
 import { fill, type Locale } from "@/i18n/config";
 import { getDict, Rich } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
@@ -53,7 +53,7 @@ export function ShopView({ lang }: { lang: Locale }) {
           {t.services.items.map((s, i) => (
             <StaggerItem key={s.title}>
               <a
-                href={SERVICE_META[i].link === "skool" ? SKOOL_URL : calLinks(lang)[SERVICE_META[i].link]}
+                href={SERVICE_META[i].link === "skool" ? JOIN_URL : calLinks(lang)[SERVICE_META[i].link]}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex h-full flex-col rounded-card border border-line bg-paper-light p-7 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-teal-400/40 hover:shadow-lift focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper-sand"

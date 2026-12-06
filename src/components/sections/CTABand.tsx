@@ -1,4 +1,4 @@
-import { SKOOL_URL } from "@/lib/config";
+import { JOIN_URL } from "@/lib/config";
 import { localeHref, type Locale } from "@/i18n/config";
 import { Rich } from "@/i18n/Rich";
 import { Container } from "../ui/Container";
@@ -61,7 +61,7 @@ export function CTABand({
             <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-paper/75">{t.subtitle}</p>
 
             <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <CTAButton href={SKOOL_URL} variant="onDark" size="lg" className="w-full sm:w-auto">
+              <CTAButton href={JOIN_URL} variant="onDark" size="lg" className="w-full sm:w-auto">
                 {join}
                 <MedIcon name="arrowRight" className="h-4 w-4" />
               </CTAButton>

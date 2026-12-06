@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { SKOOL_URL } from "@/lib/config";
+import { JOIN_URL } from "@/lib/config";
 import { localeHref, stripLocale, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { MedIcon } from "./ui/MedIcon";
@@ -53,7 +53,7 @@ export function MobileCTABar({ lang, t, join }: { lang: Locale; t: Dict["mobileB
           </Link>
         )}
         <a
-          href={SKOOL_URL}
+          href={JOIN_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex flex-1 items-center justify-center gap-2 rounded-card bg-petrol-700 px-5 py-3 text-[15px] font-medium text-paper-light transition-colors hover:bg-petrol-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper active:translate-y-px"

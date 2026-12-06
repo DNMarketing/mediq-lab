@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { SKOOL_URL } from "@/lib/config";
+import { JOIN_URL } from "@/lib/config";
 import { fill, localeHref, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 
@@ -19,7 +19,7 @@ type Option = { label: string; next: string };
 type Node = { bot: string[]; ctas?: CTA[]; options?: Option[] };
 
 function buildTree(lang: Locale, t: T, join: string, money: Dict["money"]): Record<string, Node> {
-  const JOIN: CTA = { label: join, href: SKOOL_URL, external: true, primary: true };
+  const JOIN: CTA = { label: join, href: JOIN_URL, external: true, primary: true };
   const page = (p: string) => localeHref(lang, p);
   const lines = (arr: string[]) => arr.map((s) => fill(s, money));
   const o = t.options;
@@ -275,7 +275,7 @@ export function MedIQChat({ lang, t, join, money }: { lang: Locale; t: T; join: 
               </div>
             )}
             <a
-              href={SKOOL_URL}
+              href={JOIN_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="flex w-full items-center justify-center gap-2 rounded-card bg-copper-500 px-4 py-2.5 text-sm font-semibold text-petrol-900 transition-colors hover:bg-copper-400"

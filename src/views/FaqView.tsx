@@ -1,4 +1,4 @@
-import { SKOOL_URL } from "@/lib/config";
+import { JOIN_URL } from "@/lib/config";
 import { fill, localeHref, type Locale } from "@/i18n/config";
 import { getDict } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
@@ -26,7 +26,7 @@ export function FaqView({ lang }: { lang: Locale }) {
         lead={t.intro.lead}
         actions={
           <>
-            <CTAButton href={SKOOL_URL} size="lg">
+            <CTAButton href={JOIN_URL} size="lg">
               {d.common.join}
               <MedIcon name="arrowRight" className="h-4 w-4" />
             </CTAButton>

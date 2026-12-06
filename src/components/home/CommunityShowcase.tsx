@@ -1,4 +1,4 @@
-import { SKOOL_URL } from "@/lib/config";
+import { JOIN_URL } from "@/lib/config";
 import { COMMUNITY_SHOTS } from "@/lib/images";
 import type { Dict } from "@/i18n/de";
 import { Rich } from "@/i18n/Rich";
@@ -60,7 +60,7 @@ export function CommunityShowcase({ t }: { t: Dict["communityShowcase"] }) {
       <Reveal delay={0.15}>
         <div className="mt-12 flex flex-col items-center gap-5 border-t border-line pt-10 sm:flex-row sm:justify-between">
           <p className="text-center text-xs text-ink-mute sm:text-left">{t.caption}</p>
-          <CTAButton href={SKOOL_URL} size="lg" className="w-full sm:w-auto">
+          <CTAButton href={JOIN_URL} size="lg" className="w-full sm:w-auto">
             {t.cta}
             <MedIcon name="arrowRight" className="h-4 w-4" />
           </CTAButton>

@@ -1,10 +1,18 @@
 /**
  * Zentrale Konfiguration für medIQ lab.
  *
- * Alle Kauf-/Beitritts-CTAs der Seite verlinken auf diese eine Konstante.
- * Finale Skool-URL (lt. Kunde, 2026-10-04).
+ * Skool-Gruppe der Community (Info-Seite). Nur noch für Hinweise „in der Community
+ * fragen“ und als Profil-Link (sameAs), nicht mehr für den Kauf.
  */
 export const SKOOL_URL = "https://www.skool.com/med-iq-lab-9744/about";
+
+/**
+ * Alle Kauf-/Beitritts-CTAs: Stripe-Zahlungslink „medIQ lab Community“, 34,99 € im Monat
+ * (Stripe-Konto medIQ Lab by schlenker advisory, Preis price_1UjfwjE0hwgqnsaPU0docA5v,
+ * angelegt 06.12.2026). Nach der Zahlung lädt der Zap „medIQ lab: Stripe-Kauf zu
+ * Skool-Zugang“ (Zapier-Konto von Hannah) die Person automatisch in die Skool-Gruppe ein.
+ */
+export const JOIN_URL = "https://buy.stripe.com/9B6aEX7Dd6jmbVQ4QS7Vm03";
 
 /** Instagram-Profil der Marke (Footer-Link, sameAs in JSON-LD). */
 export const INSTAGRAM_URL = "https://www.instagram.com/mediq.lab/";
@@ -23,7 +31,7 @@ export const NAV_LINKS = [
 ] as const;
 
 /**
- * Preis der Mitgliedschaft auf Skool: 34,99 € im Monat (lt. Kunde, E-Mail vom 13.11.2026).
+ * Preis der Mitgliedschaft: 34,99 € im Monat (lt. Kunde, E-Mail vom 13.11.2026), Zahlung über Stripe.
  * Ersetzt das frühere Jahresmodell (399 €). Anzeige-Texte stehen in `money` der Wörterbücher.
  */
 export const PRICING = {

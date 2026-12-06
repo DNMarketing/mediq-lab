@@ -1,4 +1,4 @@
-import { SKOOL_URL } from "@/lib/config";
+import { JOIN_URL } from "@/lib/config";
 import { IMAGES } from "@/lib/images";
 import { fill } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
@@ -54,7 +54,7 @@ export function Pricing({ t, money, join }: { t: Dict["pageProgramm"]["pricing"]
               ))}
             </ul>
 
-            <CTAButton href={SKOOL_URL} variant="onDark" size="lg" className="mt-8 w-full">
+            <CTAButton href={JOIN_URL} variant="onDark" size="lg" className="mt-8 w-full">
               {join}
               <MedIcon name="arrowRight" className="h-4 w-4" />
             </CTAButton>

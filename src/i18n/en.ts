@@ -53,6 +53,7 @@ export const en: Dict = {
     legal: "Legal",
     impressum: "Legal notice",
     datenschutz: "Privacy policy",
+    cancel: "Cancel contracts here",
     rights: "© 2026 medIQ lab. All rights reserved.",
     disclaimer: "medIQ lab is not a substitute for official university teaching. Results vary from person to person.",
   },
@@ -61,7 +62,7 @@ export const en: Dict = {
     eyebrow: "Faith & Hannah · founders of medIQ lab",
     title: "The study system for medical school\n*we wish we'd had ourselves.*",
     lead: "We're Faith and Hannah, and we're medical students ourselves, in our fourth year. At medIQ lab you get what we were missing at the start: study methods, exam strategy, our own AI study app and a community that has your back. Whether you study in Germany or elsewhere in the EU.",
-    note: "Free intro call · community {monthly} a month via Skool",
+    note: "Free intro call · community {monthly} a month",
     imgAlt: "Faith (left) and Hannah (right), the founders of medIQ lab, in white coats with stethoscopes",
     videoCta: "Meet us in the video",
   },
@@ -94,7 +95,7 @@ export const en: Dict = {
       {
         title: "Workshops & live events",
         body: "In the community you put your plan into practice: workshops on study strategies and resilience, Study Together, live quizzes and guest lectures by doctors. Live every week.",
-        meta: "{monthly} a month via Skool",
+        meta: "{monthly} a month",
         cta: "Go to the community",
       },
       {
@@ -263,7 +264,7 @@ export const en: Dict = {
     badge: "All inclusive",
     blurb: "Community and all workshops, one monthly price.",
     per: "/ month",
-    billing: "Billed monthly, securely via Skool.",
+    billing: "Billed monthly, securely via Stripe.",
     included: [
       "Access to the community on Skool",
       "Workshop series, about twice per semester",
@@ -274,7 +275,7 @@ export const en: Dict = {
       "Our own AI study app",
     ],
     details: "See all details",
-    note: "Sign-up & payment securely via Skool · no hidden costs",
+    note: "Payment securely via Stripe · no hidden costs",
     extra: "Optional extra: a personal study-plan session for {lernplan}.",
     extraCta: "Book a study plan",
   },
@@ -293,7 +294,7 @@ export const en: Dict = {
       },
       {
         q: "How do sign-up and payment work?",
-        a: "Fully and securely via Skool. You click a button, land in the medIQ lab community and sign up for the membership there. This website doesn't process any payments.",
+        a: "Securely via Stripe. You click a button, pay by card, Klarna or another payment method and right after that you receive your invitation to the medIQ lab community on Skool by email.",
       },
     ],
     all: "All questions & answers",
@@ -303,7 +304,7 @@ export const en: Dict = {
     eyebrow: "medIQ lab",
     title: "Study smarter from today, *not harder.*",
     subtitle: "Every semester you secure now is time and money you don't lose. Join the medIQ lab community and build your learning system with workshops, weekly live events and study sheets.",
-    note: "Sign-up & payment securely via Skool · {monthly} a month, everything included · no hidden costs",
+    note: "Payment securely via Stripe · {monthly} a month, everything included · no hidden costs",
     secondary: "Programme & pricing",
   },
 
@@ -357,7 +358,7 @@ export const en: Dict = {
         "One price, everything included:",
         "{monthly} a month. Community and all workshops are included.",
         "Plus: video series, weekly live events, guest lectures by doctors, exam simulations, downloads and the AI study app.",
-        "Sign-up runs securely via Skool. If you like, you can add a personal study-plan session for {lernplan}.",
+        "Payment runs securely via Stripe and you get access to the community by email. If you like, you can add a personal study-plan session for {lernplan}.",
       ],
       who: [
         "For medical students in Germany and across the EU, at public or private universities, from the first semester to final exams.",
@@ -479,13 +480,13 @@ export const en: Dict = {
     pricing: {
       eyebrow: "How to get in",
       title: "One price, everything included",
-      subtitle: "One membership with everything you need: community and all workshops included. Sign-up and payment run securely via Skool.",
+      subtitle: "One membership with everything you need: community and all workshops included. Payment runs securely via Stripe, the community itself is on Skool.",
       imgAlt: "Group of students in conversation",
       badge: "All inclusive",
       plan: "Membership",
       blurb: "Your complete system, month after month. Community and all workshops are included.",
       per: "/ month",
-      billing: "Billed monthly, securely via Skool.",
+      billing: "Billed monthly, securely via Stripe.",
       compare: "For comparison: a single lost semester quickly costs many times that in rent, living expenses and lost time. At private and foreign universities a repeat year can also easily cost {lost}. The membership pays for itself if it saves you a single lost semester.",
       included: [
         "Access to the medIQ lab community on Skool",
@@ -498,13 +499,13 @@ export const en: Dict = {
         "Semester planner, study sheets & exam guide",
         "Our own AI study app",
       ],
-      ctaNote: "Monthly · securely via Skool · everything included",
-      note: "Note: all content, sign-up and payment run on Skool. This page informs you and sends you there.",
+      ctaNote: "Monthly · securely via Stripe · everything included",
+      note: "Note: payment runs securely via Stripe. Right after that you receive your invitation to the community on Skool by email, where you find all content.",
     },
     cta: {
       eyebrow: "Get started",
       title: "Ready? *Then join the community.*",
-      subtitle: "Sign-up, payment and all content run securely via Skool. This page informs you and sends you there.",
+      subtitle: "Payment runs securely via Stripe, and afterwards you find all content in the community on Skool.",
       secondary: "Open questions? See the FAQ",
     },
   },
@@ -608,7 +609,7 @@ export const en: Dict = {
   pageFaq: {
     title: "FAQ: cost, sign-up and how it works",
     description:
-      "What medIQ lab costs, how sign-up via Skool works, whether there's a campus discount and whether it fits if you study in Germany: answers at a glance.",
+      "What medIQ lab costs, how sign-up works, whether there's a campus discount and whether it fits if you study in Germany: answers at a glance.",
     intro: {
       eyebrow: "FAQ",
       title: "Frequently asked questions about medIQ lab",
@@ -638,7 +639,7 @@ export const en: Dict = {
       },
       {
         q: "How do sign-up and payment work?",
-        a: "Sign-up and payment run fully and securely via Skool. You click one of the buttons, land in the medIQ lab community on Skool and sign up for the membership there. This website doesn't process any payments.",
+        a: "Payment runs securely via Stripe. You click one of the buttons, pay by card, Klarna or another payment method and right after that you receive your invitation to the medIQ lab community on Skool by email.",
       },
     ],
     cta: {
@@ -664,7 +665,7 @@ export const en: Dict = {
     },
     email: { title: "Email", body: "Prefer the classic way? Write to us directly." },
     booking: { title: "Book a call", body: "Free intro call, 30 minutes: together we look at where you stand and what would help you most.", cta: "Pick a time" },
-    note: "We usually reply within a few working days. Sign-up and payment go directly via Skool, this page doesn't process any payments.",
+    note: "We usually reply within a few working days. Payment runs securely via Stripe and you get access to the community by email.",
     form: {
       title: "Write to us",
       sub: "We'll get back to you personally.",
@@ -677,6 +678,46 @@ export const en: Dict = {
       message: "Message",
       submit: "Send message",
       consent: "By submitting you agree to the processing of your details for handling your request (see privacy policy).",
+    },
+  },
+
+  pageKuendigen: {
+    title: "Cancel contracts here",
+    description: "Cancel your medIQ lab membership or your AI study app subscription online. You'll receive a confirmation by email.",
+    intro: {
+      eyebrow: "Cancellation",
+      title: "Cancel contracts *here.*",
+      lead: "Here you can cancel your membership in the medIQ lab community or your AI study app subscription. Fill in the fields and click “Cancel now”. We'll confirm receipt by email.",
+    },
+    form: {
+      title: "Your cancellation",
+      honeypot: "Don't fill this out:",
+      contract: "Which contract would you like to cancel?",
+      contractCommunity: "medIQ lab community (membership)",
+      contractApp: "medIQ lab AI study app (subscription)",
+      name: "First and last name",
+      email: "Email address",
+      emailHint: "The address you used when signing up.",
+      type: "Type of cancellation",
+      typeOrdinary: "Regular cancellation",
+      typeExtraordinary: "Termination for cause",
+      reason: "Reason",
+      reasonHint: "Only needed for a termination for cause.",
+      date: "As of when?",
+      dateNext: "At the earliest possible date",
+      dateCustom: "As of a specific date",
+      dateLabel: "Date",
+      submit: "Cancel now",
+      note: "After sending, you'll see your cancellation with date and time and can save it. We'll send the confirmation of receipt to your email address.",
+    },
+    danke: {
+      title: "We've received your cancellation.",
+      lead: "Thank you. We'll also confirm receipt by email and get in touch if anything is unclear.",
+      summary: "Your details",
+      received: "Received on",
+      print: "Save or print confirmation",
+      back: "Back to the homepage",
+      empty: "We've received your cancellation. You'll get the confirmation with all details by email.",
     },
   },
 
@@ -749,7 +790,7 @@ export const en: Dict = {
           cta: "Go to the community",
         },
       ],
-      note: "You book appointments via Cal.com, the membership runs via Skool.",
+      note: "You book appointments via Cal.com, you pay the membership securely via Stripe.",
     },
   },
 
