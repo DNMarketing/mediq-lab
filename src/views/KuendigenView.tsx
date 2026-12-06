@@ -17,6 +17,8 @@ export function kuendigenDankeMeta(lang: Locale) {
   return pageMetadata(lang, "/kuendigen/danke", { title: t.danke.title, noindex: true });
 }
 
+const LOCALE_TAG: Record<string, string> = { de: "de-DE", en: "en-GB", fr: "fr-FR", it: "it-IT" };
+
 export function KuendigenView({ lang }: { lang: Locale }) {
   const t = getDict(lang).pageKuendigen;
   return (
@@ -25,15 +27,13 @@ export function KuendigenView({ lang }: { lang: Locale }) {
       <div data-mobilecta="hide">
         <Section tone="paper" className="pt-6 sm:pt-8">
           <div className="max-w-3xl">
-            <KuendigungForm t={t.form} lang={lang} action={`${localeHref(lang, "/kuendigen/danke")}/`.replace(/\/\/$/, "/")} />
+            <KuendigungForm t={t.form} m={t.mail} lang={lang} locale={LOCALE_TAG[lang] ?? "de-DE"} action={`${localeHref(lang, "/kuendigen/danke")}/`.replace(/\/\/$/, "/")} />
           </div>
         </Section>
       </div>
     </>
   );
 }
-
-const LOCALE_TAG: Record<string, string> = { de: "de-DE", en: "en-GB", fr: "fr-FR", it: "it-IT" };
 
 export function KuendigenDankeView({ lang }: { lang: Locale }) {
   const t = getDict(lang).pageKuendigen;

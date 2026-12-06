@@ -12,27 +12,39 @@ type T = {
   reason: string; reasonHint: string; date: string; dateNext: string; dateCustom: string; dateLabel: string;
   submit: string; note: string;
 };
+type Mail = { hello: string; intro: string; received: string; contract: string; type: string; date: string; reason: string; email: string; questions: string; regards: string; team: string; company: string };
 
 const input =
   "w-full rounded-card border border-line-strong bg-paper-light px-4 py-3 text-ink placeholder:text-ink-mute transition-colors focus:border-petrol-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper";
 const radio = "flex cursor-pointer items-start gap-3 rounded-card border border-line-strong bg-paper-light px-4 py-3 text-ink has-[:checked]:border-petrol-700 has-[:checked]:bg-petrol-50";
 
-export function KuendigungForm({ t, lang, action }: { t: T; lang: string; action: string }) {
+export function KuendigungForm({ t, m, lang, locale, action }: { t: T; m: Mail; lang: string; locale: string; action: string }) {
   const [art, setArt] = useState("ordentlich");
   const [zeit, setZeit] = useState("naechstmoeglich");
 
   const merken = (e: React.FormEvent<HTMLFormElement>) => {
+    const form = e.currentTarget;
+    const d = new FormData(form);
+    const zeile = (k: string) => String(d.get(k) || "").trim();
+    const jetzt = new Date();
+    const zum = zeile("zum") === t.dateCustom && zeile("datum")
+      ? new Date(zeile("datum") + "T12:00:00").toLocaleDateString(locale, { dateStyle: "long" })
+      : t.dateNext;
+    const eingang = jetzt.toLocaleString(locale, { dateStyle: "long", timeStyle: "short", timeZone: "Europe/Berlin" });
+    // Fertiger Text der Eingangsbestätigung (§ 312k BGB), den Zapier unverändert per E-Mail an die Person schickt
+    const text = [
+      `${m.hello} ${zeile("name")},`, "", m.intro, "",
+      `${m.received}: ${eingang}`, `${m.contract}: ${zeile("vertrag")}`, `${m.type}: ${zeile("art")}`,
+      `${m.date}: ${zum}`, ...(zeile("grund") ? [`${m.reason}: ${zeile("grund")}`] : []), `${m.email}: ${zeile("email")}`,
+      "", m.questions, "", m.regards, m.team, "", m.company,
+    ].join("\n");
+    const feld = form.querySelector<HTMLInputElement>('input[name="bestaetigung"]');
+    if (feld) feld.value = text;
     try {
-      const d = new FormData(e.currentTarget);
-      const zeile = (k: string) => String(d.get(k) || "").trim();
-      sessionStorage.setItem(
-        "mediq-kuendigung",
-        JSON.stringify({
-          zeitpunkt: new Date().toISOString(),
-          vertrag: zeile("vertrag"), name: zeile("name"), email: zeile("email"),
-          art: zeile("art"), grund: zeile("grund"), zum: zeile("zum") === "datum" ? zeile("datum") : t.dateNext,
-        }),
-      );
+      sessionStorage.setItem("mediq-kuendigung", JSON.stringify({
+        zeitpunkt: jetzt.toISOString(), vertrag: zeile("vertrag"), name: zeile("name"), email: zeile("email"),
+        art: zeile("art"), grund: zeile("grund"), zum,
+      }));
     } catch {}
   };
 
@@ -41,6 +53,7 @@ export function KuendigungForm({ t, lang, action }: { t: T; lang: string; action
       className="rounded-card border border-line bg-paper-light p-7 shadow-soft sm:p-8">
       <input type="hidden" name="form-name" value="kuendigung" />
       <input type="hidden" name="sprache" value={lang} />
+      <input type="hidden" name="bestaetigung" value="" />
       <p className="hidden"><label>{t.honeypot} <input name="bot-field" /></label></p>
 
       <h2 className="font-display text-2xl font-semibold text-ink">{t.title}</h2>
@@ -82,8 +95,8 @@ export function KuendigungForm({ t, lang, action }: { t: T; lang: string; action
       <fieldset className="mt-6">
         <legend className="mb-2 block text-sm font-medium text-ink">{t.date}</legend>
         <div className="grid gap-3 sm:grid-cols-2">
-          <label className={radio}><input type="radio" name="zum" value="naechstmoeglich" checked={zeit === "naechstmoeglich"} onChange={() => setZeit("naechstmoeglich")} className="mt-1 accent-petrol-700" /> {t.dateNext}</label>
-          <label className={radio}><input type="radio" name="zum" value="datum" checked={zeit === "datum"} onChange={() => setZeit("datum")} className="mt-1 accent-petrol-700" /> {t.dateCustom}</label>
+          <label className={radio}><input type="radio" name="zum" value={t.dateNext} checked={zeit === "naechstmoeglich"} onChange={() => setZeit("naechstmoeglich")} className="mt-1 accent-petrol-700" /> {t.dateNext}</label>
+          <label className={radio}><input type="radio" name="zum" value={t.dateCustom} checked={zeit === "datum"} onChange={() => setZeit("datum")} className="mt-1 accent-petrol-700" /> {t.dateCustom}</label>
         </div>
         {/* Immer im HTML, damit Netlify das Feld beim Deploy erkennt; nur sichtbar und Pflicht bei „bestimmtes Datum“ */}
         <div className="mt-3 max-w-xs" hidden={zeit !== "datum"}>
