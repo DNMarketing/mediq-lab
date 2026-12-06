@@ -663,6 +663,7 @@ export const fr: Dict = {
       cta: "Vers la communauté",
     },
     email: { title: "E-mail", body: "Tu préfères le classique ? Écris-nous directement." },
+    booking: { title: "Réserver un appel", body: "Appel découverte gratuit, 30 minutes : nous regardons ensemble où tu en es et ce qui t’aiderait le plus.", cta: "Choisir un créneau" },
     note: "Nous répondons généralement sous quelques jours ouvrés. Pour l'inscription et le paiement, tout passe directement par Skool, cette page ne traite aucun paiement.",
     form: {
       title: "Écris-nous",
@@ -729,18 +730,21 @@ export const fr: Dict = {
         {
           price: "gratuit",
           title: "Appel découverte individuel",
+          duration: "30 minutes",
           body: "Nous regardons ensemble où tu en es et ce qui t'aiderait le plus en ce moment. Sans engagement.",
           cta: "Choisir un créneau",
         },
         {
           price: "{lernplan}",
           title: "Planning de révision personnalisé",
+          duration: "60 minutes, paiement à la réservation",
           body: "Nous créons avec toi ton planning de révision, adapté à tes examens et à ton quotidien.",
           cta: "Réserver un rendez-vous",
         },
         {
           price: "{monthly} / mois",
           title: "Communauté medIQ lab",
+          duration: "",
           body: "Ateliers, événements live, fiches et échanges avec d'autres étudiants en médecine sur Skool.",
           cta: "Vers la communauté",
         },

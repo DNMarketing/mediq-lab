@@ -65,6 +65,7 @@ export function ShopView({ lang }: { lang: Locale }) {
                   <span className="font-display text-xl font-semibold text-ink">{fill(s.price, d.money)}</span>
                 </div>
                 <h3 className="mt-6 font-display text-xl font-semibold leading-snug text-ink">{s.title}</h3>
+                {s.duration && <p className="mt-1 text-sm font-medium text-copper-600">{s.duration}</p>}
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-soft">{s.body}</p>
                 <span className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-petrol-700 transition-colors group-hover:text-copper-600">
                   {s.cta}

@@ -672,6 +672,7 @@ export const de = {
       cta: "Zur Community",
     },
     email: { title: "E-Mail", body: "Lieber klassisch? Schreib uns direkt." },
+    booking: { title: "Termin buchen", body: "Kostenloses Infogespräch, 30 Minuten: Wir schauen gemeinsam, wo du stehst und was dir weiterhilft.", cta: "Termin wählen" },
     note: "Wir antworten in der Regel innerhalb weniger Werktage. Für Anmeldung und Zahlung geht es direkt über Skool, diese Seite wickelt keine Zahlung ab.",
     form: {
       title: "Schreib uns",
@@ -738,18 +739,21 @@ export const de = {
         {
           price: "kostenlos",
           title: "Individuelles Infogespräch",
+          duration: "30 Minuten",
           body: "Wir schauen gemeinsam, wo du stehst und was dir gerade am meisten weiterhilft. Unverbindlich.",
           cta: "Termin wählen",
         },
         {
           price: "{lernplan}",
           title: "Persönliche Lernplan-Erstellung",
+          duration: "60 Minuten, Zahlung bei der Buchung",
           body: "Wir erstellen mit dir deinen Lernplan, abgestimmt auf deine Prüfungen und deinen Alltag.",
           cta: "Termin buchen",
         },
         {
           price: "{monthly} / Monat",
           title: "medIQ lab Community",
+          duration: "",
           body: "Workshops, Live-Events, Lernzettel und Austausch mit anderen Medizinstudierenden auf Skool.",
           cta: "Zur Community",
         },

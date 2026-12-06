@@ -663,6 +663,7 @@ export const it: Dict = {
       cta: "Vai alla community",
     },
     email: { title: "E-mail", body: "Preferisci il classico? Scrivici direttamente." },
+    booking: { title: "Prenota un colloquio", body: "Colloquio conoscitivo gratuito, 30 minuti: vediamo insieme a che punto sei e cosa ti può aiutare di più.", cta: "Scegli un orario" },
     note: "Di norma rispondiamo entro pochi giorni lavorativi. Per iscrizione e pagamento si passa direttamente da Skool, questa pagina non gestisce alcun pagamento.",
     form: {
       title: "Scrivici",
@@ -729,18 +730,21 @@ export const it: Dict = {
         {
           price: "gratuito",
           title: "Colloquio conoscitivo individuale",
+          duration: "30 minuti",
           body: "Guardiamo insieme a che punto sei e cosa ti aiuterebbe di più in questo momento. Senza impegno.",
           cta: "Scegli un orario",
         },
         {
           price: "{lernplan}",
           title: "Piano di studio personale",
+          duration: "60 minuti, pagamento alla prenotazione",
           body: "Creiamo con te il tuo piano di studio, su misura per i tuoi esami e la tua quotidianità.",
           cta: "Prenota un appuntamento",
         },
         {
           price: "{monthly} / mese",
           title: "Community medIQ lab",
+          duration: "",
           body: "Workshop, eventi live, schemi e scambio con altri studenti di medicina su Skool.",
           cta: "Vai alla community",
         },

@@ -663,6 +663,7 @@ export const en: Dict = {
       cta: "Go to the community",
     },
     email: { title: "Email", body: "Prefer the classic way? Write to us directly." },
+    booking: { title: "Book a call", body: "Free intro call, 30 minutes: together we look at where you stand and what would help you most.", cta: "Pick a time" },
     note: "We usually reply within a few working days. Sign-up and payment go directly via Skool, this page doesn't process any payments.",
     form: {
       title: "Write to us",
@@ -729,18 +730,21 @@ export const en: Dict = {
         {
           price: "free",
           title: "One-to-one intro call",
+          duration: "30 minutes",
           body: "Together we look at where you stand and what would help you most right now. No obligation.",
           cta: "Pick a time",
         },
         {
           price: "{lernplan}",
           title: "Personal study-plan session",
+          duration: "60 minutes, paid when booking",
           body: "We create your study plan with you, tailored to your exams and your everyday life.",
           cta: "Book a session",
         },
         {
           price: "{monthly} / month",
           title: "medIQ lab community",
+          duration: "",
           body: "Workshops, live events, study sheets and exchange with other medical students on Skool.",
           cta: "Go to the community",
         },

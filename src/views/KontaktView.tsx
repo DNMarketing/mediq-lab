@@ -1,4 +1,4 @@
-import { SKOOL_URL, CONTACT_EMAIL } from "@/lib/config";
+import { SKOOL_URL, CONTACT_EMAIL, calLinks } from "@/lib/config";
 import type { Locale } from "@/i18n/config";
 import { getDict, Rich } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
@@ -44,6 +44,20 @@ export function KontaktView({ lang }: { lang: Locale }) {
                       <span className="mt-1 block text-sm leading-relaxed text-ink-soft">{t.community.body}</span>
                       <span className="mt-2 inline-flex items-center gap-1.5 text-sm font-medium text-copper-600">
                         {t.community.cta}
+                        <MedIcon name="arrowRight" className="h-4 w-4" />
+                      </span>
+                    </span>
+                  </a>
+
+                  <a href={calLinks(lang).info} target="_blank" rel="noopener noreferrer" className={card}>
+                    <span className={icon}>
+                      <MedIcon name="pulse" className="h-6 w-6" />
+                    </span>
+                    <span>
+                      <span className="block font-display text-lg font-semibold text-ink">{t.booking.title}</span>
+                      <span className="mt-1 block text-sm leading-relaxed text-ink-soft">{t.booking.body}</span>
+                      <span className="mt-2 inline-flex items-center gap-1.5 text-sm font-medium text-copper-600">
+                        {t.booking.cta}
                         <MedIcon name="arrowRight" className="h-4 w-4" />
                       </span>
                     </span>
