@@ -85,12 +85,11 @@ export function KuendigungForm({ t, lang, action }: { t: T; lang: string; action
           <label className={radio}><input type="radio" name="zum" value="naechstmoeglich" checked={zeit === "naechstmoeglich"} onChange={() => setZeit("naechstmoeglich")} className="mt-1 accent-petrol-700" /> {t.dateNext}</label>
           <label className={radio}><input type="radio" name="zum" value="datum" checked={zeit === "datum"} onChange={() => setZeit("datum")} className="mt-1 accent-petrol-700" /> {t.dateCustom}</label>
         </div>
-        {zeit === "datum" && (
-          <div className="mt-3 max-w-xs">
-            <label htmlFor="k-datum" className="mb-1.5 block text-sm font-medium text-ink">{t.dateLabel}</label>
-            <input id="k-datum" name="datum" type="date" required className={input} />
-          </div>
-        )}
+        {/* Immer im HTML, damit Netlify das Feld beim Deploy erkennt; nur sichtbar und Pflicht bei „bestimmtes Datum“ */}
+        <div className="mt-3 max-w-xs" hidden={zeit !== "datum"}>
+          <label htmlFor="k-datum" className="mb-1.5 block text-sm font-medium text-ink">{t.dateLabel}</label>
+          <input id="k-datum" name="datum" type="date" required={zeit === "datum"} className={input} />
+        </div>
       </fieldset>
 
       <button type="submit"
