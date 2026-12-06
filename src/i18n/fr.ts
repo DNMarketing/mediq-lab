@@ -720,6 +720,8 @@ export const fr: Dict = {
       hello: "Bonjour",
       intro: "nous te confirmons la réception de ta résiliation chez medIQ lab.",
       term: "Important : si ton abonnement est encore dans sa durée minimale, il prend fin au plus tôt à son terme. Nous te confirmerons la date de fin exacte par e-mail.",
+      end: "Ton abonnement prend fin le",
+      access: "D'ici là, tu gardes un accès complet à la communauté.",
       received: "Reçue le",
       contract: "Contrat",
       type: "Type de résiliation",
@@ -733,7 +735,7 @@ export const fr: Dict = {
     },
     danke: {
       title: "Nous avons bien reçu ta résiliation.",
-      lead: "Merci. Nous te confirmons aussi la réception par e-mail et te recontactons si quelque chose n'est pas clair.",
+      lead: "Merci. Dans quelques minutes, tu recevras par e-mail la confirmation avec la date de fin exacte de ton abonnement.",
       summary: "Tes informations",
       received: "Reçue le",
       print: "Enregistrer ou imprimer la confirmation",

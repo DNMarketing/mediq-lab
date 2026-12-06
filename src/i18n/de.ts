@@ -729,6 +729,8 @@ export const de = {
       hello: "Hallo",
       intro: "wir bestätigen dir hiermit den Eingang deiner Kündigung bei medIQ lab.",
       term: "Wichtig: Läuft deine Mitgliedschaft noch in der Mindestlaufzeit, endet sie frühestens zu deren Ende. Das genaue Enddatum bestätigen wir dir noch per E-Mail.",
+      end: "Deine Mitgliedschaft endet am",
+      access: "Bis dahin hast du weiterhin vollen Zugang zur Community.",
       received: "Eingegangen am",
       contract: "Vertrag",
       type: "Art der Kündigung",
@@ -742,7 +744,7 @@ export const de = {
     },
     danke: {
       title: "Deine Kündigung ist bei uns eingegangen.",
-      lead: "Danke. Wir bestätigen dir den Eingang zusätzlich per E-Mail und melden uns, falls etwas unklar ist.",
+      lead: "Danke. In wenigen Minuten bekommst du die Bestätigung mit dem genauen Enddatum deiner Mitgliedschaft per E-Mail.",
       summary: "Deine Angaben",
       received: "Eingegangen am",
       print: "Bestätigung speichern oder drucken",

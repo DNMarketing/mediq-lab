@@ -12,7 +12,7 @@ type T = {
   reason: string; reasonHint: string; date: string; dateNext: string; dateCustom: string; dateLabel: string;
   submit: string; note: string;
 };
-type Mail = { hello: string; intro: string; term: string; received: string; contract: string; type: string; date: string; reason: string; email: string; questions: string; regards: string; team: string; company: string };
+type Mail = { hello: string; intro: string; term: string; end: string; access: string; received: string; contract: string; type: string; date: string; reason: string; email: string; questions: string; regards: string; team: string; company: string };
 
 const input =
   "w-full rounded-card border border-line-strong bg-paper-light px-4 py-3 text-ink placeholder:text-ink-mute transition-colors focus:border-petrol-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper";
@@ -31,15 +31,21 @@ export function KuendigungForm({ t, m, lang, locale, action }: { t: T; m: Mail; 
       ? new Date(zeile("datum") + "T12:00:00").toLocaleDateString(locale, { dateStyle: "long" })
       : t.dateNext;
     const eingang = jetzt.toLocaleString(locale, { dateStyle: "long", timeStyle: "short", timeZone: "Europe/Berlin" });
-    // Fertiger Text der Eingangsbestätigung (§ 312k BGB), den Zapier unverändert per E-Mail an die Person schickt
-    const text = [
+    // Texte der Eingangsbestätigung (§ 312k BGB). Die Netlify-Funktion submission-created trägt die Kündigung
+    // in Stripe ein und schickt „vorlage“ mit dem berechneten Enddatum statt [[ENDE]]; klappt das nicht,
+    // geht „bestaetigung“ (ohne genaues Datum) raus und info@ bekommt einen Hinweis.
+    const kopf = [
       `${m.hello} ${zeile("name")},`, "", m.intro, "",
-      `${m.received}: ${eingang}`, `${m.contract}: ${zeile("vertrag")}`, `${m.type}: ${zeile("art")}`,
-      `${m.date}: ${zum}`, ...(zeile("grund") ? [`${m.reason}: ${zeile("grund")}`] : []), `${m.email}: ${zeile("email")}`,
-      "", m.term, "", m.questions, "", m.regards, m.team, "", m.company,
-    ].join("\n");
+      `${m.received}: ${eingang}`, `${m.contract}: ${zeile("vertrag")}`, `${m.type}: ${zeile("art")}`, `${m.date}: ${zum}`,
+    ];
+    const angaben = [...(zeile("grund") ? [`${m.reason}: ${zeile("grund")}`] : []), `${m.email}: ${zeile("email")}`];
+    const schluss = ["", m.questions, "", m.regards, m.team, "", m.company];
+    const text = [...kopf, ...angaben, "", m.term, ...schluss].join("\n");
+    const vorlage = [...kopf, `${m.end}: [[ENDE]]`, ...angaben, "", m.access, ...schluss].join("\n");
     const feld = form.querySelector<HTMLInputElement>('input[name="bestaetigung"]');
     if (feld) feld.value = text;
+    const feldVorlage = form.querySelector<HTMLInputElement>('input[name="vorlage"]');
+    if (feldVorlage) feldVorlage.value = vorlage;
     try {
       sessionStorage.setItem("mediq-kuendigung", JSON.stringify({
         zeitpunkt: jetzt.toISOString(), vertrag: zeile("vertrag"), name: zeile("name"), email: zeile("email"),
@@ -54,6 +60,7 @@ export function KuendigungForm({ t, m, lang, locale, action }: { t: T; m: Mail; 
       <input type="hidden" name="form-name" value="kuendigung" />
       <input type="hidden" name="sprache" value={lang} />
       <input type="hidden" name="bestaetigung" value="" />
+      <input type="hidden" name="vorlage" value="" />
       <p className="hidden"><label>{t.honeypot} <input name="bot-field" /></label></p>
 
       <h2 className="font-display text-2xl font-semibold text-ink">{t.title}</h2>

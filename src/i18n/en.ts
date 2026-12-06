@@ -720,6 +720,8 @@ export const en: Dict = {
       hello: "Hello",
       intro: "we hereby confirm receipt of your cancellation with medIQ lab.",
       term: "Please note: if your membership is still within its minimum term, it ends at the earliest when the term ends. We'll confirm the exact end date by email.",
+      end: "Your membership ends on",
+      access: "Until then you keep full access to the community.",
       received: "Received on",
       contract: "Contract",
       type: "Type of cancellation",
@@ -733,7 +735,7 @@ export const en: Dict = {
     },
     danke: {
       title: "We've received your cancellation.",
-      lead: "Thank you. We'll also confirm receipt by email and get in touch if anything is unclear.",
+      lead: "Thank you. Within a few minutes you'll receive the confirmation with the exact end date of your membership by email.",
       summary: "Your details",
       received: "Received on",
       print: "Save or print confirmation",

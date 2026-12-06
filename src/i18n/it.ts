@@ -720,6 +720,8 @@ export const it: Dict = {
       hello: "Ciao",
       intro: "ti confermiamo la ricezione della tua disdetta presso medIQ lab.",
       term: "Importante: se l'abbonamento è ancora nella durata minima, termina al più presto alla sua scadenza. Ti confermeremo la data di fine esatta via e-mail.",
+      end: "Il tuo abbonamento termina il",
+      access: "Fino ad allora mantieni l'accesso completo alla community.",
       received: "Ricevuta il",
       contract: "Contratto",
       type: "Tipo di disdetta",
@@ -733,7 +735,7 @@ export const it: Dict = {
     },
     danke: {
       title: "Abbiamo ricevuto la tua disdetta.",
-      lead: "Grazie. Ti confermiamo la ricezione anche via e-mail e ti contattiamo se qualcosa non è chiaro.",
+      lead: "Grazie. Tra pochi minuti riceverai via e-mail la conferma con la data di fine esatta del tuo abbonamento.",
       summary: "I tuoi dati",
       received: "Ricevuta il",
       print: "Salva o stampa la conferma",
