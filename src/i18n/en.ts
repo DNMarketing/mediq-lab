@@ -264,7 +264,7 @@ export const en: Dict = {
     badge: "All inclusive",
     blurb: "Community and all workshops, one monthly price.",
     per: "/ month",
-    billing: "Billed monthly, securely via Stripe.",
+    billing: "Billed monthly, cancel monthly, securely via Stripe.",
     included: [
       "Access to the community on Skool",
       "Workshop series, about twice per semester",
@@ -294,7 +294,7 @@ export const en: Dict = {
       },
       {
         q: "How do sign-up and payment work?",
-        a: "Securely via Stripe. You click a button, pay by card, Klarna or another payment method and right after that you receive your invitation to the medIQ lab community on Skool by email.",
+        a: "Securely via Stripe. You click a button, pay by card, Klarna or another payment method and right after that you receive your invitation to the medIQ lab community on Skool by email. You can cancel the membership monthly, for example via “Cancel contracts here” at the bottom of every page.",
       },
     ],
     all: "All questions & answers",
@@ -486,7 +486,7 @@ export const en: Dict = {
       plan: "Membership",
       blurb: "Your complete system, month after month. Community and all workshops are included.",
       per: "/ month",
-      billing: "Billed monthly, securely via Stripe.",
+      billing: "Billed monthly, cancel monthly, securely via Stripe.",
       compare: "For comparison: a single lost semester quickly costs many times that in rent, living expenses and lost time. At private and foreign universities a repeat year can also easily cost {lost}. The membership pays for itself if it saves you a single lost semester.",
       included: [
         "Access to the medIQ lab community on Skool",
@@ -499,7 +499,7 @@ export const en: Dict = {
         "Semester planner, study sheets & exam guide",
         "Our own AI study app",
       ],
-      ctaNote: "Monthly · securely via Stripe · everything included",
+      ctaNote: "Cancel monthly · securely via Stripe · everything included",
       note: "Note: payment runs securely via Stripe. Right after that you receive your invitation to the community on Skool by email, where you find all content.",
     },
     cta: {
@@ -639,7 +639,7 @@ export const en: Dict = {
       },
       {
         q: "How do sign-up and payment work?",
-        a: "Payment runs securely via Stripe. You click one of the buttons, pay by card, Klarna or another payment method and right after that you receive your invitation to the medIQ lab community on Skool by email.",
+        a: "Payment runs securely via Stripe. You click one of the buttons, pay by card, Klarna or another payment method and right after that you receive your invitation to the medIQ lab community on Skool by email. You can cancel the membership monthly, for example via “Cancel contracts here” at the bottom of every page.",
       },
     ],
     cta: {

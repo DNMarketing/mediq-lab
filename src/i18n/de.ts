@@ -272,7 +272,7 @@ export const de = {
     badge: "Alles inklusive",
     blurb: "Community und alle Workshops, ein Preis im Monat.",
     per: "/ Monat",
-    billing: "Monatlich, sicher über Stripe.",
+    billing: "Monatlich kündbar, sicher über Stripe.",
     included: [
       "Zugang zur Community auf Skool",
       "Workshop-Reihe, etwa 2× pro Semester",
@@ -302,7 +302,7 @@ export const de = {
       },
       {
         q: "Wie laufen Anmeldung und Zahlung ab?",
-        a: "Sicher über Stripe. Du klickst auf einen Button, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool.",
+        a: "Sicher über Stripe. Du klickst auf einen Button, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool. Die Mitgliedschaft ist monatlich kündbar, zum Beispiel über „Verträge hier kündigen“ unten auf jeder Seite.",
       },
     ],
     all: "Alle Fragen & Antworten",
@@ -495,7 +495,7 @@ export const de = {
       plan: "Mitgliedschaft",
       blurb: "Dein vollständiges System, Monat für Monat. Community und alle Workshops sind enthalten.",
       per: "/ Monat",
-      billing: "Monatlich, sicher über Stripe.",
+      billing: "Monatlich kündbar, sicher über Stripe.",
       compare: "Zum Vergleich: Ein einziges verlorenes Semester kostet schnell ein Vielfaches an Miete, Lebenshaltung und verlorener Zeit. An Privat- und Auslands-Unis kostet ein Wiederholungsjahr außerdem schnell {lost}. Die Mitgliedschaft rechnet sich schon, wenn sie dir ein einziges verlorenes Semester erspart.",
       included: [
         "Zugang zur medIQ lab Community auf Skool",
@@ -508,7 +508,7 @@ export const de = {
         "Semesterplaner, Lernzettel & Klausur-Leitfaden",
         "Unsere eigene KI-Lernapp",
       ],
-      ctaNote: "Monatlich · sicher über Stripe · alles inklusive",
+      ctaNote: "Monatlich kündbar · sicher über Stripe · alles inklusive",
       note: "Hinweis: Die Zahlung läuft sicher über Stripe. Danach bekommst du per E-Mail die Einladung in die Community auf Skool, dort findest du alle Inhalte.",
     },
     cta: {
@@ -648,7 +648,7 @@ export const de = {
       },
       {
         q: "Wie laufen Anmeldung und Zahlung ab?",
-        a: "Die Zahlung läuft sicher über Stripe. Du klickst auf einen der Buttons, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool.",
+        a: "Die Zahlung läuft sicher über Stripe. Du klickst auf einen der Buttons, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool. Die Mitgliedschaft ist monatlich kündbar, zum Beispiel über „Verträge hier kündigen“ unten auf jeder Seite.",
       },
     ],
     cta: {

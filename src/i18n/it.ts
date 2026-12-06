@@ -264,7 +264,7 @@ export const it: Dict = {
     badge: "Tutto incluso",
     blurb: "La community e tutti i workshop, un solo prezzo al mese.",
     per: "/ mese",
-    billing: "Pagamento mensile, sicuro tramite Stripe.",
+    billing: "Pagamento mensile, disdetta mensile, sicuro tramite Stripe.",
     included: [
       "Accesso alla community su Skool",
       "Serie di workshop, circa 2× a semestre",
@@ -294,7 +294,7 @@ export const it: Dict = {
       },
       {
         q: "Come funzionano iscrizione e pagamento?",
-        a: "In sicurezza tramite Stripe. Clicchi un pulsante, paghi con carta, Klarna o un altro metodo di pagamento e subito dopo ricevi via e-mail l'invito alla community medIQ lab su Skool.",
+        a: "In sicurezza tramite Stripe. Clicchi un pulsante, paghi con carta, Klarna o un altro metodo di pagamento e subito dopo ricevi via e-mail l'invito alla community medIQ lab su Skool. L'abbonamento si può disdire ogni mese, ad esempio tramite “Disdici i contratti qui” in fondo a ogni pagina.",
       },
     ],
     all: "Tutte le domande & risposte",
@@ -486,7 +486,7 @@ export const it: Dict = {
       plan: "Abbonamento",
       blurb: "Il tuo sistema completo, mese dopo mese. Community e tutti i workshop sono inclusi.",
       per: "/ mese",
-      billing: "Pagamento mensile, sicuro tramite Stripe.",
+      billing: "Pagamento mensile, disdetta mensile, sicuro tramite Stripe.",
       compare: "Per confronto: un solo semestre perso può costare facilmente molto di più in affitto, spese di vita e tempo perso. In un'università privata o all'estero un anno di ripetizione può costare facilmente {lost} in più. L'abbonamento si ripaga già se ti risparmia un solo semestre perso.",
       included: [
         "Accesso alla community medIQ lab su Skool",
@@ -499,7 +499,7 @@ export const it: Dict = {
         "Planner del semestre, schemi & guida all'esame",
         "La nostra app di studio con IA",
       ],
-      ctaNote: "Mensile · sicuro tramite Stripe · tutto incluso",
+      ctaNote: "Disdetta mensile · sicuro tramite Stripe · tutto incluso",
       note: "Nota: il pagamento avviene in sicurezza tramite Stripe. Subito dopo ricevi via e-mail l'invito alla community su Skool, dove trovi tutti i contenuti.",
     },
     cta: {
@@ -639,7 +639,7 @@ export const it: Dict = {
       },
       {
         q: "Come funzionano iscrizione e pagamento?",
-        a: "Il pagamento avviene in sicurezza tramite Stripe. Clicchi uno dei pulsanti, paghi con carta, Klarna o un altro metodo di pagamento e subito dopo ricevi via e-mail l'invito alla community medIQ lab su Skool.",
+        a: "Il pagamento avviene in sicurezza tramite Stripe. Clicchi uno dei pulsanti, paghi con carta, Klarna o un altro metodo di pagamento e subito dopo ricevi via e-mail l'invito alla community medIQ lab su Skool. L'abbonamento si può disdire ogni mese, ad esempio tramite “Disdici i contratti qui” in fondo a ogni pagina.",
       },
     ],
     cta: {
