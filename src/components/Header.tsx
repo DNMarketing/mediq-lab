@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/cn";
-import { APP_URL, JOIN_URL } from "@/lib/config";
+import { APP_URL } from "@/lib/config";
+import { joinHref } from "@/lib/join";
 import { localeHref, stripLocale, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { CTAButton } from "./ui/CTAButton";
@@ -105,7 +106,7 @@ export function Header({
             className="hidden items-center gap-1.5 rounded-card border border-line-strong px-3.5 py-2 text-sm font-medium text-ink transition-colors hover:border-petrol-700 hover:text-petrol-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 xl:inline-flex"
           />
           <LanguageSwitcher lang={lang} label={common.language} fixedPath={langPath} />
-          <CTAButton href={JOIN_URL} size="md">
+          <CTAButton href={joinHref(lang)} size="md" external={false}>
             {common.join}
           </CTAButton>
         </div>
@@ -151,9 +152,12 @@ export function Header({
             <div className="mt-3 border-t border-line px-3 pt-4">
               <LanguageSwitcher lang={lang} label={common.language} variant="chips" fixedPath={langPath} />
             </div>
-            <CTAButton href={JOIN_URL} size="lg" className="mt-3 w-full">
-              {common.join}
-            </CTAButton>
+            {/* schließt das Menü auch, wenn nur der Anker auf derselben Seite wechselt */}
+            <div onClick={() => setOpen(false)}>
+              <CTAButton href={joinHref(lang)} size="lg" className="mt-3 w-full" external={false}>
+                {common.join}
+              </CTAButton>
+            </div>
           </Container>
         </div>
       )}

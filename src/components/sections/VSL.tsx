@@ -1,4 +1,4 @@
-import { JOIN_URL } from "@/lib/config";
+import { joinHref } from "@/lib/join";
 import { localeHref, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { Section, SectionHeading } from "../ui/Section";
@@ -18,7 +18,7 @@ export function VSL({ lang, t, video, join }: { lang: Locale; t: Dict["pageProgr
           </Reveal>
           <Reveal delay={0.1}>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <CTAButton href={JOIN_URL} size="lg">
+              <CTAButton href={joinHref(lang)} size="lg" external={false}>
                 {join}
                 <MedIcon name="arrowRight" className="h-4 w-4" />
               </CTAButton>

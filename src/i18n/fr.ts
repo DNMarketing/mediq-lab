@@ -3,6 +3,9 @@ import type { Dict } from "./de";
 export const fr: Dict = {
   money: {
     monthly: "34,99\u00A0€",
+    monthlyYear: "29,99\u00A0€",
+    totalYear: "359,88\u00A0€",
+    totalFlex: "104,97\u00A0€",
     lernplan: "49\u00A0€",
     lost: "10 000 à 20 000\u00A0€",
   },
@@ -65,7 +68,7 @@ export const fr: Dict = {
     eyebrow: "Faith & Hannah · fondatrices de medIQ lab",
     title: "Le système d'apprentissage pour la médecine\n*que nous aurions aimé avoir.*",
     lead: "Nous sommes Faith et Hannah, et nous étudions nous-mêmes la médecine, en 4e année. Chez medIQ lab, tu trouves ce qui nous a manqué au début : une méthode d'apprentissage, une stratégie d'examen, notre propre appli IA et une communauté qui te soutient. Que tu étudies en Allemagne ou ailleurs dans l'UE.",
-    note: "Appel découverte gratuit · communauté à {monthly} par mois",
+    note: "Appel découverte gratuit · communauté dès {monthlyYear} par mois",
     imgAlt: "Faith (à gauche) et Hannah (à droite), les fondatrices de medIQ lab, en blouse blanche avec un stéthoscope",
     videoCta: "Fais notre connaissance en vidéo",
   },
@@ -98,7 +101,7 @@ export const fr: Dict = {
       {
         title: "Ateliers & événements live",
         body: "Dans la communauté, tu mets ton plan en pratique : ateliers sur les stratégies d'apprentissage et la résilience, Study Together, quiz en direct et conférences de médecins invités. En live chaque semaine.",
-        meta: "{monthly} par mois",
+        meta: "dès {monthlyYear} par mois",
         cta: "Vers la communauté",
       },
       {
@@ -255,19 +258,19 @@ export const fr: Dict = {
     line1: "Une année de redoublement dans une université privée ou à l'étranger coûte vite",
     value1: "{lost}.",
     line2: "Un mois de medIQ lab :",
-    value2: "{monthly}.",
+    value2: "dès {monthlyYear}.",
     text: "La question n'est pas de savoir si tu peux te permettre medIQ lab, mais si tu peux te permettre une année perdue.",
   },
 
   offer: {
     eyebrow: "Comment rejoindre",
-    title: "Un prix, tout inclus",
+    title: "Deux durées, tout inclus",
     subtitle: "Un abonnement avec communauté, ateliers, séries vidéo, événements live hebdomadaires, téléchargements et appli IA.",
     plan: "Abonnement",
     badge: "Tout inclus",
-    blurb: "La communauté et tous les ateliers, un seul prix par mois.",
+    blurb: "La communauté et tous les ateliers. Tu choisis seulement la durée d'engagement.",
     per: "/ mois",
-    billing: "Paiement mensuel, résiliable chaque mois, sécurisé via Stripe.",
+    billing: "Paiement mensuel, résiliable chaque mois après la durée minimale, sécurisé via Stripe.",
     included: [
       "Accès à la communauté sur Skool",
       "Série d'ateliers, environ 2× par semestre",
@@ -297,7 +300,7 @@ export const fr: Dict = {
       },
       {
         q: "Comment se passent l'inscription et le paiement ?",
-        a: "En toute sécurité via Stripe. Tu cliques sur un bouton, tu paies par carte, Klarna ou un autre moyen de paiement et tu reçois aussitôt par e-mail ton invitation à la communauté medIQ lab sur Skool. L'abonnement est résiliable chaque mois, par exemple via « Résilier un contrat ici » en bas de chaque page.",
+        a: "En toute sécurité via Stripe. Tu cliques sur un bouton, tu paies par carte, Klarna ou un autre moyen de paiement et tu reçois aussitôt par e-mail ton invitation à la communauté medIQ lab sur Skool. Tu choisis entre une durée minimale de 12 mois ({monthlyYear} par mois) et de 3 mois ({monthly} par mois), ensuite l'abonnement est résiliable chaque mois. Tu peux résilier à tout moment via « Résilier un contrat ici » en bas de chaque page, avec effet au plus tôt à la fin de la durée minimale.",
       },
     ],
     all: "Toutes les questions & réponses",
@@ -307,7 +310,7 @@ export const fr: Dict = {
     eyebrow: "medIQ lab",
     title: "Apprends plus intelligemment dès aujourd'hui, *pas plus dur.*",
     subtitle: "Chaque semestre que tu sécurises maintenant, c'est du temps et de l'argent que tu ne perds pas. Rejoins la communauté medIQ lab et construis ton système d'apprentissage avec des ateliers, des événements live chaque semaine et des fiches.",
-    note: "Paiement sécurisé via Stripe · {monthly} par mois, tout inclus · sans frais cachés",
+    note: "Paiement sécurisé via Stripe · dès {monthlyYear} par mois, tout inclus · sans frais cachés",
     secondary: "Programme & tarifs",
   },
 
@@ -355,11 +358,11 @@ export const fr: Dict = {
       ],
       cost: [
         "Compréhensible, c'est la façon la plus chère de perdre du temps.",
-        "Une année de redoublement dans une université privée ou à l'étranger coûte vite {lost}. medIQ lab coûte {monthly} par mois et est conçu pour t'épargner exactement cela.",
+        "Une année de redoublement dans une université privée ou à l'étranger coûte vite {lost}. medIQ lab coûte dès {monthlyYear} par mois et est conçu pour t'épargner exactement cela.",
       ],
       price: [
-        "Un prix, tout inclus :",
-        "{monthly} par mois. La communauté et tous les ateliers sont inclus.",
+        "Deux durées, tout inclus :",
+        "{monthlyYear} par mois avec une durée minimale de 12 mois ou {monthly} par mois avec 3 mois, ensuite résiliable chaque mois. La communauté et tous les ateliers sont inclus.",
         "En plus : séries vidéo, événements live hebdomadaires, conférences de médecins, simulations d'examen, téléchargements et appli IA.",
         "Le paiement se fait en toute sécurité via Stripe et tu reçois l'accès à la communauté par e-mail. En option, tu peux réserver la création de ton planning de révision personnalisé pour {lernplan}.",
       ],
@@ -482,14 +485,14 @@ export const fr: Dict = {
     ],
     pricing: {
       eyebrow: "Comment rejoindre",
-      title: "Un prix, tout inclus",
+      title: "Deux durées, tout inclus",
       subtitle: "Un abonnement avec tout ce dont tu as besoin : communauté et tous les ateliers inclus. Paiement sécurisé via Stripe, la communauté elle-même est sur Skool.",
       imgAlt: "Groupe d'étudiants en discussion",
       badge: "Tout inclus",
       plan: "Abonnement",
       blurb: "Ton système complet, mois après mois. La communauté et tous les ateliers sont inclus.",
       per: "/ mois",
-      billing: "Paiement mensuel, résiliable chaque mois, sécurisé via Stripe.",
+      billing: "Paiement mensuel, résiliable chaque mois après la durée minimale, sécurisé via Stripe.",
       compare: "À titre de comparaison : un seul semestre perdu coûte vite bien plus en loyer, frais de vie et temps perdu. Dans une université privée ou à l'étranger, une année de redoublement coûte en outre vite {lost}. L'abonnement est rentabilisé dès qu'il t'épargne un seul semestre perdu.",
       included: [
         "Accès à la communauté medIQ lab sur Skool",
@@ -502,7 +505,7 @@ export const fr: Dict = {
         "Planificateur de semestre, fiches & guide d'examen",
         "Notre propre appli d'apprentissage IA",
       ],
-      ctaNote: "Résiliable chaque mois · sécurisé via Stripe · tout inclus",
+      ctaNote: "Résiliable chaque mois après la durée minimale · sécurisé via Stripe · tout inclus",
       note: "Remarque : le paiement se fait en toute sécurité via Stripe. Tu reçois ensuite par e-mail ton invitation à la communauté sur Skool, où tu trouves tous les contenus.",
     },
     cta: {
@@ -630,7 +633,7 @@ export const fr: Dict = {
       },
       {
         q: "Combien coûte l'abonnement ?",
-        a: "{monthly} par mois, tout inclus : communauté, série d'ateliers, séries vidéo, événements live hebdomadaires comme Study Together et Community Café, conférences, simulations d'examen, téléchargements et appli IA. Il n'y a pas de frais cachés. En option, tu peux ajouter la création de ton planning de révision personnalisé pour {lernplan}. Tu trouves tous les formats en détail dans le [programme de l'abonnement](/fr/programm/).",
+        a: "Tu choisis entre deux durées : {monthlyYear} par mois avec une durée minimale de 12 mois ou {monthly} par mois avec 3 mois, ensuite résiliable chaque mois. Tout inclus : communauté, série d'ateliers, séries vidéo, événements live hebdomadaires comme Study Together et Community Café, conférences, simulations d'examen, téléchargements et appli IA. Il n'y a pas de frais cachés. En option, tu peux ajouter la création de ton planning de révision personnalisé pour {lernplan}. Tu trouves tous les formats en détail dans le [programme de l'abonnement](/fr/programm/).",
       },
       {
         q: "Y a-t-il des réductions ?",
@@ -642,7 +645,7 @@ export const fr: Dict = {
       },
       {
         q: "Comment se passent l'inscription et le paiement ?",
-        a: "Le paiement se fait en toute sécurité via Stripe. Tu cliques sur l'un des boutons, tu paies par carte, Klarna ou un autre moyen de paiement et tu reçois aussitôt par e-mail ton invitation à la communauté medIQ lab sur Skool. L'abonnement est résiliable chaque mois, par exemple via « Résilier un contrat ici » en bas de chaque page.",
+        a: "Le paiement se fait en toute sécurité via Stripe. Tu cliques sur l'un des boutons, tu paies par carte, Klarna ou un autre moyen de paiement et tu reçois aussitôt par e-mail ton invitation à la communauté medIQ lab sur Skool. Tu choisis entre une durée minimale de 12 mois ({monthlyYear} par mois) et de 3 mois ({monthly} par mois), ensuite l'abonnement est résiliable chaque mois. Tu peux résilier à tout moment via « Résilier un contrat ici » en bas de chaque page, avec effet au plus tôt à la fin de la durée minimale.",
       },
     ],
     cta: {
@@ -690,7 +693,7 @@ export const fr: Dict = {
     intro: {
       eyebrow: "Résiliation",
       title: "Résilier un contrat *ici.*",
-      lead: "Ici, tu peux résilier ton abonnement à la communauté medIQ lab ou à l'application d'apprentissage IA. Remplis les champs et clique sur « Résilier maintenant ». Nous te confirmons la réception par e-mail.",
+      lead: "Ici, tu peux résilier ton abonnement à la communauté medIQ lab ou à l'application d'apprentissage IA. Remplis les champs et clique sur « Résilier maintenant ». Nous te confirmons la réception par e-mail. Si tu as choisi une durée minimale, l'abonnement prend fin au plus tôt à son terme, ensuite à la fin du mois en cours.",
     },
     form: {
       title: "Ta résiliation",
@@ -716,6 +719,7 @@ export const fr: Dict = {
     mail: {
       hello: "Bonjour",
       intro: "nous te confirmons la réception de ta résiliation chez medIQ lab.",
+      term: "Important : si ton abonnement est encore dans sa durée minimale, il prend fin au plus tôt à son terme. Nous te confirmerons la date de fin exacte par e-mail.",
       received: "Reçue le",
       contract: "Contrat",
       type: "Type de résiliation",
@@ -854,7 +858,7 @@ export const fr: Dict = {
           cta: "Réserver un rendez-vous",
         },
         {
-          price: "{monthly} / mois",
+          price: "dès {monthlyYear} / mois",
           title: "Communauté medIQ lab",
           duration: "",
           body: "Ateliers, événements live, fiches et échanges avec d'autres étudiants en médecine sur Skool.",
@@ -880,5 +884,25 @@ export const fr: Dict = {
     a2: " s'appliquent à ton achat. Droit de rétractation : ",
     wr: "information sur la rétractation",
     a3: ".",
+  },
+
+  /** Laufzeiten der Mitgliedschaft (Preis-Karten, seit 06.12.2026) */
+  plans: {
+    per: "/ mois",
+    after: "Ensuite résiliable chaque mois",
+    jahr: {
+      name: "12 mois",
+      badge: "60 € de moins par an",
+      term: "Durée minimale de 12 mois",
+      total: "{total} pour les 12 premiers mois",
+      cta: "Choisir 12 mois",
+    },
+    flex: {
+      name: "3 mois",
+      badge: "",
+      term: "Durée minimale de 3 mois",
+      total: "{total} pour les 3 premiers mois",
+      cta: "Choisir 3 mois",
+    },
   },
 };

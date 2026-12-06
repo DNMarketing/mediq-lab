@@ -7,6 +7,9 @@
 export const de = {
   money: {
     monthly: "34,99\u00A0€",
+    monthlyYear: "29,99\u00A0€",
+    totalYear: "359,88\u00A0€",
+    totalFlex: "104,97\u00A0€",
     lernplan: "49\u00A0€",
     lost: "10.000 bis 20.000\u00A0€",
   },
@@ -71,7 +74,7 @@ export const de = {
     title: "Das Lernsystem fürs Medizinstudium,\n*das wir uns selbst gewünscht hätten.*",
     lead:
       "Wir sind Faith und Hannah und studieren selbst Medizin, im 4. Studienjahr. Bei medIQ lab bekommst du, was uns am Anfang gefehlt hat: Lernmethodik, Prüfungsstrategie, unsere eigene KI-Lernapp und eine Community, die dich trägt. Egal ob du in Deutschland oder im EU-Ausland studierst.",
-    note: "Infogespräch kostenlos · Community {monthly} im Monat",
+    note: "Infogespräch kostenlos · Community ab {monthlyYear} im Monat",
     imgAlt: "Faith (links) und Hannah (rechts), die Gründerinnen von medIQ lab, im Arztkittel mit Stethoskop",
     videoCta: "Uns im Video kennenlernen",
   },
@@ -104,7 +107,7 @@ export const de = {
       {
         title: "Workshops & Live-Events",
         body: "In der Community setzt du deinen Plan um: Workshops zu Lernstrategien und Resilienz, Study Together, Live-Quiz und Gastvorträge von Ärztinnen und Ärzten. Jede Woche live.",
-        meta: "{monthly} im Monat",
+        meta: "ab {monthlyYear} im Monat",
         cta: "Zur Community",
       },
       {
@@ -262,20 +265,20 @@ export const de = {
     line1: "Ein Wiederholungsjahr an einer Privat- oder Auslandsuni kostet schnell",
     value1: "{lost}.",
     line2: "Ein Monat medIQ lab:",
-    value2: "{monthly}.",
+    value2: "ab {monthlyYear}.",
     text: "Die Frage ist nicht, ob du dir medIQ lab leisten kannst, sondern ob du dir ein verlorenes Jahr leisten willst.",
   },
 
   offer: {
     eyebrow: "So kommst du rein",
-    title: "Ein Preis, alles drin",
+    title: "Zwei Laufzeiten, alles drin",
     subtitle:
       "Eine Mitgliedschaft mit Community, Workshops, Videoreihen, wöchentlichen Live-Events, Downloads und KI-Lernapp.",
     plan: "Mitgliedschaft",
     badge: "Alles inklusive",
-    blurb: "Community und alle Workshops, ein Preis im Monat.",
+    blurb: "Community und alle Workshops. Du wählst nur, wie lange du dich festlegst.",
     per: "/ Monat",
-    billing: "Monatlich kündbar, sicher über Stripe.",
+    billing: "Nach der Mindestlaufzeit monatlich kündbar, sicher über Stripe.",
     included: [
       "Zugang zur Community auf Skool",
       "Workshop-Reihe, etwa 2× pro Semester",
@@ -305,7 +308,7 @@ export const de = {
       },
       {
         q: "Wie laufen Anmeldung und Zahlung ab?",
-        a: "Sicher über Stripe. Du klickst auf einen Button, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool. Die Mitgliedschaft ist monatlich kündbar, zum Beispiel über „Verträge hier kündigen“ unten auf jeder Seite.",
+        a: "Sicher über Stripe. Du klickst auf einen Button, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool. Du wählst zwischen 12 Monaten ({monthlyYear} im Monat) und 3 Monaten ({monthly} im Monat) Mindestlaufzeit, danach ist die Mitgliedschaft monatlich kündbar. Kündigen kannst du jederzeit über „Verträge hier kündigen“ unten auf jeder Seite, wirksam frühestens zum Ende der Mindestlaufzeit.",
       },
     ],
     all: "Alle Fragen & Antworten",
@@ -316,7 +319,7 @@ export const de = {
     title: "Lern ab heute klüger, *nicht härter.*",
     subtitle:
       "Jedes Semester, das du jetzt sicherst, ist Zeit und Geld, das du nicht verlierst. Tritt der medIQ lab Community bei und bau dein Lernsystem mit Workshops, wöchentlichen Live-Events und Lernzetteln auf.",
-    note: "Zahlung sicher über Stripe · {monthly} im Monat, alles inklusive · keine versteckten Kosten",
+    note: "Zahlung sicher über Stripe · ab {monthlyYear} im Monat, alles inklusive · keine versteckten Kosten",
     secondary: "Programm & Preise",
   },
 
@@ -364,11 +367,11 @@ export const de = {
       ],
       cost: [
         "Verständlich, das ist die teuerste Art, Zeit zu verlieren.",
-        "Ein Wiederholungsjahr kostet an Privat- und Auslands-Unis schnell {lost}. medIQ lab kostet {monthly} im Monat, und soll dir genau das ersparen.",
+        "Ein Wiederholungsjahr kostet an Privat- und Auslands-Unis schnell {lost}. medIQ lab kostet ab {monthlyYear} im Monat, und soll dir genau das ersparen.",
       ],
       price: [
-        "Ein Preis, alles drin:",
-        "{monthly} im Monat. Community und alle Workshops sind enthalten.",
+        "Zwei Laufzeiten, alles drin:",
+        "{monthlyYear} im Monat bei 12 Monaten oder {monthly} im Monat bei 3 Monaten Mindestlaufzeit, danach monatlich kündbar. Community und alle Workshops sind enthalten.",
         "Dazu: Videoreihen, wöchentliche Live-Events, Gastvorträge von Ärzt:innen, Prüfungssimulationen, Downloads und KI-Lernapp.",
         "Die Zahlung läuft sicher über Stripe, den Zugang zur Community bekommst du per E-Mail. Optional gibt es die persönliche Lernplan-Erstellung für {lernplan}.",
       ],
@@ -491,14 +494,14 @@ export const de = {
     ],
     pricing: {
       eyebrow: "So kommst du rein",
-      title: "Ein Preis, alles drin",
+      title: "Zwei Laufzeiten, alles drin",
       subtitle: "Eine Mitgliedschaft mit allem, was du brauchst: Community und alle Workshops inklusive. Die Zahlung läuft sicher über Stripe, die Community findest du auf Skool.",
       imgAlt: "Lernende Gruppe im Gespräch",
       badge: "Alles inklusive",
       plan: "Mitgliedschaft",
       blurb: "Dein vollständiges System, Monat für Monat. Community und alle Workshops sind enthalten.",
       per: "/ Monat",
-      billing: "Monatlich kündbar, sicher über Stripe.",
+      billing: "Nach der Mindestlaufzeit monatlich kündbar, sicher über Stripe.",
       compare: "Zum Vergleich: Ein einziges verlorenes Semester kostet schnell ein Vielfaches an Miete, Lebenshaltung und verlorener Zeit. An Privat- und Auslands-Unis kostet ein Wiederholungsjahr außerdem schnell {lost}. Die Mitgliedschaft rechnet sich schon, wenn sie dir ein einziges verlorenes Semester erspart.",
       included: [
         "Zugang zur medIQ lab Community auf Skool",
@@ -511,7 +514,7 @@ export const de = {
         "Semesterplaner, Lernzettel & Klausur-Leitfaden",
         "Unsere eigene KI-Lernapp",
       ],
-      ctaNote: "Monatlich kündbar · sicher über Stripe · alles inklusive",
+      ctaNote: "Nach der Mindestlaufzeit monatlich kündbar · sicher über Stripe · alles inklusive",
       note: "Hinweis: Die Zahlung läuft sicher über Stripe. Danach bekommst du per E-Mail die Einladung in die Community auf Skool, dort findest du alle Inhalte.",
     },
     cta: {
@@ -639,7 +642,7 @@ export const de = {
       },
       {
         q: "Was kostet die Mitgliedschaft?",
-        a: "{monthly} im Monat, alles inklusive: Community, Workshop-Reihe, Videoreihen, wöchentliche Live-Events wie Study Together und Community-Café, Gastvorträge, Prüfungssimulationen, Downloads und die KI-Lernapp. Es gibt keine versteckten Kosten. Optional kannst du eine persönliche Lernplan-Erstellung für {lernplan} dazubuchen. Alle Formate im Detail findest du im [Programm der Mitgliedschaft](/programm/).",
+        a: "Du wählst zwischen zwei Laufzeiten: {monthlyYear} im Monat bei 12 Monaten Mindestlaufzeit oder {monthly} im Monat bei 3 Monaten, danach monatlich kündbar. Alles inklusive: Community, Workshop-Reihe, Videoreihen, wöchentliche Live-Events wie Study Together und Community-Café, Gastvorträge, Prüfungssimulationen, Downloads und die KI-Lernapp. Es gibt keine versteckten Kosten. Optional kannst du eine persönliche Lernplan-Erstellung für {lernplan} dazubuchen. Alle Formate im Detail findest du im [Programm der Mitgliedschaft](/programm/).",
       },
       {
         q: "Gibt es Rabatte?",
@@ -651,7 +654,7 @@ export const de = {
       },
       {
         q: "Wie laufen Anmeldung und Zahlung ab?",
-        a: "Die Zahlung läuft sicher über Stripe. Du klickst auf einen der Buttons, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool. Die Mitgliedschaft ist monatlich kündbar, zum Beispiel über „Verträge hier kündigen“ unten auf jeder Seite.",
+        a: "Die Zahlung läuft sicher über Stripe. Du klickst auf einen der Buttons, zahlst per Karte, Klarna oder einer anderen Zahlart und bekommst direkt danach per E-Mail die Einladung in die medIQ lab Community auf Skool. Du wählst zwischen 12 Monaten ({monthlyYear} im Monat) und 3 Monaten ({monthly} im Monat) Mindestlaufzeit, danach ist die Mitgliedschaft monatlich kündbar. Kündigen kannst du jederzeit über „Verträge hier kündigen“ unten auf jeder Seite, wirksam frühestens zum Ende der Mindestlaufzeit.",
       },
     ],
     cta: {
@@ -699,7 +702,7 @@ export const de = {
     intro: {
       eyebrow: "Kündigung",
       title: "Verträge hier *kündigen.*",
-      lead: "Hier kannst du deine Mitgliedschaft in der medIQ lab Community oder dein Abo der KI-Lernapp kündigen. Fülle die Felder aus und klicke auf „Jetzt kündigen“. Wir bestätigen dir den Eingang per E-Mail.",
+      lead: "Hier kannst du deine Mitgliedschaft in der medIQ lab Community oder dein Abo der KI-Lernapp kündigen. Fülle die Felder aus und klicke auf „Jetzt kündigen“. Wir bestätigen dir den Eingang per E-Mail. Hast du eine Mindestlaufzeit gewählt, endet die Mitgliedschaft frühestens zu deren Ende, danach zum Ende des laufenden Monats.",
     },
     form: {
       title: "Deine Kündigung",
@@ -725,6 +728,7 @@ export const de = {
     mail: {
       hello: "Hallo",
       intro: "wir bestätigen dir hiermit den Eingang deiner Kündigung bei medIQ lab.",
+      term: "Wichtig: Läuft deine Mitgliedschaft noch in der Mindestlaufzeit, endet sie frühestens zu deren Ende. Das genaue Enddatum bestätigen wir dir noch per E-Mail.",
       received: "Eingegangen am",
       contract: "Vertrag",
       type: "Art der Kündigung",
@@ -863,7 +867,7 @@ export const de = {
           cta: "Termin buchen",
         },
         {
-          price: "{monthly} / Monat",
+          price: "ab {monthlyYear} / Monat",
           title: "medIQ lab Community",
           duration: "",
           body: "Workshops, Live-Events, Lernzettel und Austausch mit anderen Medizinstudierenden auf Skool.",
@@ -890,6 +894,26 @@ export const de = {
     a2: ". Infos zum Widerrufsrecht: ",
     wr: "Widerrufsbelehrung",
     a3: ".",
+  },
+
+  /** Laufzeiten der Mitgliedschaft (Preis-Karten, seit 06.12.2026) */
+  plans: {
+    per: "/ Monat",
+    after: "Danach monatlich kündbar",
+    jahr: {
+      name: "12 Monate",
+      badge: "60 € günstiger im Jahr",
+      term: "Mindestlaufzeit 12 Monate",
+      total: "{total} für die ersten 12 Monate",
+      cta: "12 Monate wählen",
+    },
+    flex: {
+      name: "3 Monate",
+      badge: "",
+      term: "Mindestlaufzeit 3 Monate",
+      total: "{total} für die ersten 3 Monate",
+      cta: "3 Monate wählen",
+    },
   },
 };
 

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { JOIN_URL } from "@/lib/config";
+import { joinHref } from "@/lib/join";
 import { fill, localeHref, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 
@@ -19,7 +19,7 @@ type Option = { label: string; next: string };
 type Node = { bot: string[]; ctas?: CTA[]; options?: Option[] };
 
 function buildTree(lang: Locale, t: T, join: string, money: Dict["money"]): Record<string, Node> {
-  const JOIN: CTA = { label: join, href: JOIN_URL, external: true, primary: true };
+  const JOIN: CTA = { label: join, href: joinHref(lang), primary: true };
   const page = (p: string) => localeHref(lang, p);
   const lines = (arr: string[]) => arr.map((s) => fill(s, money));
   const o = t.options;
@@ -92,7 +92,7 @@ const CloseIcon = () => (
   </svg>
 );
 
-function CtaButtons({ ctas }: { ctas: CTA[] }) {
+function CtaButtons({ ctas, onNavigate }: { ctas: CTA[]; onNavigate?: () => void }) {
   return (
     <div className="mt-2 flex flex-col gap-2">
       {ctas.map((c) =>
@@ -112,7 +112,10 @@ function CtaButtons({ ctas }: { ctas: CTA[] }) {
           <Link
             key={c.label}
             href={c.href}
-            className="inline-flex items-center justify-center gap-2 rounded-card border border-line-strong px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:border-petrol-700 hover:text-petrol-700"
+            onClick={c.primary ? onNavigate : undefined}
+            className={`inline-flex items-center justify-center gap-2 rounded-card px-4 py-2.5 text-sm font-medium transition-colors ${
+              c.primary ? "bg-copper-500 text-petrol-900 hover:bg-copper-400" : "border border-line-strong text-ink hover:border-petrol-700 hover:text-petrol-700"
+            }`}
           >
             {c.label}
           </Link>
@@ -241,7 +244,7 @@ export function MedIQChat({ lang, t, join, money }: { lang: Locale; t: T; join: 
                       </p>
                     ))}
                   </div>
-                  {m.ctas && <CtaButtons ctas={m.ctas} />}
+                  {m.ctas && <CtaButtons ctas={m.ctas} onNavigate={() => setOpen(false)} />}
                 </div>
               ) : (
                 <div key={i} className="ml-auto max-w-[85%] rounded-card rounded-tr-sm bg-petrol-700 px-3.5 py-2.5 text-sm leading-relaxed text-paper-light">
@@ -274,14 +277,13 @@ export function MedIQChat({ lang, t, join, money }: { lang: Locale; t: T; join: 
                 ))}
               </div>
             )}
-            <a
-              href={JOIN_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href={joinHref(lang)}
+              onClick={() => setOpen(false)}
               className="flex w-full items-center justify-center gap-2 rounded-card bg-copper-500 px-4 py-2.5 text-sm font-semibold text-petrol-900 transition-colors hover:bg-copper-400"
             >
               {join}
-            </a>
+            </Link>
           </div>
         </div>
       )}

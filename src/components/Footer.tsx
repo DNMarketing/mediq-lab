@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { APP_URL, INSTAGRAM_URL, JOIN_URL } from "@/lib/config";
+import { APP_URL, INSTAGRAM_URL } from "@/lib/config";
+import { joinHref } from "@/lib/join";
 import { LOCALES, LOCALE_NAMES, localeHref, localePath, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { Container } from "./ui/Container";
@@ -62,9 +63,9 @@ export function Footer({
 
           <nav aria-label={t.start} className="flex flex-col md:gap-3">
             <p className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-ink-mute md:mb-1">{t.start}</p>
-            <a href={JOIN_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm font-medium text-copper-600 transition-colors hover:text-copper-500 md:min-h-0">
+            <Link href={joinHref(lang)} className="inline-flex min-h-11 items-center text-sm font-medium text-copper-600 transition-colors hover:text-copper-500 md:min-h-0">
               {t.joinCommunity}
-            </a>
+            </Link>
             <Link href={localeHref(lang, "/programm")} className={link}>
               {t.programmPreise}
             </Link>

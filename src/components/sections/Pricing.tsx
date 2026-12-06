@@ -1,17 +1,16 @@
-import { JOIN_URL } from "@/lib/config";
 import { IMAGES } from "@/lib/images";
 import { fill } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
 import { Section, SectionHeading } from "../ui/Section";
 import { Reveal } from "../ui/Reveal";
-import { CTAButton } from "../ui/CTAButton";
 import { MedIcon } from "../ui/MedIcon";
 import { EditorialImage } from "../ui/EditorialImage";
 import { KaufHinweis } from "../ui/KaufHinweis";
+import { PlanCards } from "./PlanCards";
 import type { Locale } from "@/i18n/config";
 
-/** Ein Produkt, alles inklusive (Mitgliedschaft, monatlich über Stripe). */
-export function Pricing({ lang, t, money, join, hinweis }: { lang: Locale; t: Dict["pageProgramm"]["pricing"]; money: Dict["money"]; join: string; hinweis: Dict["kaufHinweis"] }) {
+/** Mitgliedschaft, alles inklusive, in zwei Laufzeiten (12 oder 3 Monate) mit je eigenem Stripe-Link. */
+export function Pricing({ lang, t, money, plans, hinweis }: { lang: Locale; t: Dict["pageProgramm"]["pricing"]; money: Dict["money"]; plans: Dict["plans"]; hinweis: Dict["kaufHinweis"] }) {
   return (
     <Section id="zugang" tone="light">
       <Reveal>
@@ -19,7 +18,7 @@ export function Pricing({ lang, t, money, join, hinweis }: { lang: Locale; t: Di
       </Reveal>
 
       <Reveal delay={0.1}>
-        <div className="relative mx-auto mt-14 max-w-3xl overflow-hidden rounded-card border border-teal-400/30 bg-petrol-900 text-paper-light shadow-glow-teal">
+        <div data-mobilecta="hide" className="relative mx-auto mt-14 max-w-3xl overflow-hidden rounded-card border border-teal-400/30 bg-petrol-900 text-paper-light shadow-glow-teal">
           <div className="glow-teal-bg pointer-events-none absolute inset-x-0 top-0 h-1/2" aria-hidden />
           {/* warmes Community-Bild als edler Kopf */}
           <div className="relative">
@@ -29,18 +28,9 @@ export function Pricing({ lang, t, money, join, hinweis }: { lang: Locale; t: Di
           </div>
 
           <div className="relative p-8 sm:p-10">
-            <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-              <div>
-                <h3 className="font-display text-2xl font-semibold text-paper-light sm:text-3xl">{t.plan}</h3>
-                <p className="mt-2 max-w-md text-sm text-paper/75">{t.blurb}</p>
-              </div>
-              <div className="shrink-0">
-                <div className="flex items-end gap-2">
-                  <span className="font-display text-5xl font-semibold text-paper-light">{money.monthly}</span>
-                  <span className="mb-2 text-sm text-paper/70">{t.per}</span>
-                </div>
-                <p className="mt-1 text-xs text-paper/60">{t.billing}</p>
-              </div>
+            <div>
+              <h3 className="font-display text-2xl font-semibold text-paper-light sm:text-3xl">{t.plan}</h3>
+              <p className="mt-2 max-w-md text-sm text-paper/75">{t.blurb}</p>
             </div>
 
             <p className="mt-6 rounded-card border border-line-onDark bg-petrol-800/50 p-4 text-xs leading-relaxed text-paper/80">{fill(t.compare, money)}</p>
@@ -56,11 +46,10 @@ export function Pricing({ lang, t, money, join, hinweis }: { lang: Locale; t: Di
               ))}
             </ul>
 
-            <CTAButton href={JOIN_URL} variant="onDark" size="lg" className="mt-8 w-full">
-              {join}
-              <MedIcon name="arrowRight" className="h-4 w-4" />
-            </CTAButton>
-            <p className="mt-3 text-center text-xs text-paper/70">{t.ctaNote}</p>
+            <div className="mt-10">
+              <PlanCards t={plans} money={money} />
+            </div>
+            <p className="mt-5 text-center text-xs text-paper/70">{t.ctaNote}</p>
             <KaufHinweis lang={lang} t={hinweis} className="mt-2" />
           </div>
         </div>

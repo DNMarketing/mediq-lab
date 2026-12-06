@@ -50,10 +50,10 @@ export function HomeView({ lang }: { lang: Locale }) {
       <FoundersIntro lang={lang} t={d.homeFounders} video={d.video} founders={d.pageUeber.founders} labels={d.pageUeber.labels} />
       <Journey lang={lang} t={d.journey} money={d.money} />
       <AppShowcase lang={lang} t={d.appShowcase} />
-      <CommunityShowcase t={d.communityShowcase} />
+      <CommunityShowcase lang={lang} t={d.communityShowcase} />
       <MethodTeaser lang={lang} t={d.methodTeaser} pillars={d.pillars} />
       <CostReframe t={d.cost} money={d.money} />
-      <OfferTeaser lang={lang} t={d.offer} money={d.money} join={d.common.join} hinweis={d.kaufHinweis} />
+      <OfferTeaser lang={lang} t={d.offer} money={d.money} plans={d.plans} hinweis={d.kaufHinweis} />
       <ShopTeaser lang={lang} t={d.shopTeaser} product={d.pageShop.product} />
       <FaqTeaser lang={lang} t={d.faqTeaser} money={d.money} />
       <CTABand lang={lang} t={d.cta} note={fill(d.cta.note, d.money)} join={d.common.join} spotsLabel={spots} secondaryPath="/programm" />

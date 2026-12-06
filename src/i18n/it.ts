@@ -3,6 +3,9 @@ import type { Dict } from "./de";
 export const it: Dict = {
   money: {
     monthly: "34,99\u00A0€",
+    monthlyYear: "29,99\u00A0€",
+    totalYear: "359,88\u00A0€",
+    totalFlex: "104,97\u00A0€",
     lernplan: "49\u00A0€",
     lost: "da 10.000 a 20.000\u00A0€",
   },
@@ -65,7 +68,7 @@ export const it: Dict = {
     eyebrow: "Faith & Hannah · fondatrici di medIQ lab",
     title: "Il sistema di studio per medicina\n*che avremmo voluto avere noi.*",
     lead: "Siamo Faith e Hannah e studiamo medicina anche noi, al 4° anno. Con medIQ lab ottieni quello che a noi mancava all'inizio: un metodo di studio, una strategia d'esame, la nostra app IA e una community che ti sostiene. Che tu studi in Germania o in un altro Paese dell'UE.",
-    note: "Colloquio conoscitivo gratuito · community a {monthly} al mese",
+    note: "Colloquio conoscitivo gratuito · community da {monthlyYear} al mese",
     imgAlt: "Faith (a sinistra) e Hannah (a destra), le fondatrici di medIQ lab, in camice con lo stetoscopio",
     videoCta: "Conoscici nel video",
   },
@@ -98,7 +101,7 @@ export const it: Dict = {
       {
         title: "Workshop & eventi live",
         body: "Nella community metti in pratica il tuo piano: workshop su strategie di studio e resilienza, Study Together, quiz dal vivo e conferenze di medici ospiti. Dal vivo ogni settimana.",
-        meta: "{monthly} al mese",
+        meta: "da {monthlyYear} al mese",
         cta: "Vai alla community",
       },
       {
@@ -255,19 +258,19 @@ export const it: Dict = {
     line1: "Un anno di ripetizione in un'università privata o all'estero può costare facilmente",
     value1: "{lost}.",
     line2: "Un mese di medIQ lab:",
-    value2: "{monthly}.",
+    value2: "da {monthlyYear}.",
     text: "La domanda non è se puoi permetterti medIQ lab, ma se puoi permetterti un anno perso.",
   },
 
   offer: {
     eyebrow: "Come entrare",
-    title: "Un prezzo, tutto incluso",
+    title: "Due durate, tutto incluso",
     subtitle: "Un abbonamento con community, workshop, serie video, eventi live settimanali, download e app IA.",
     plan: "Abbonamento",
     badge: "Tutto incluso",
-    blurb: "La community e tutti i workshop, un solo prezzo al mese.",
+    blurb: "La community e tutti i workshop. Scegli solo per quanto tempo impegnarti.",
     per: "/ mese",
-    billing: "Pagamento mensile, disdetta mensile, sicuro tramite Stripe.",
+    billing: "Pagamento mensile, disdetta mensile dopo la durata minima, sicuro tramite Stripe.",
     included: [
       "Accesso alla community su Skool",
       "Serie di workshop, circa 2× a semestre",
@@ -297,7 +300,7 @@ export const it: Dict = {
       },
       {
         q: "Come funzionano iscrizione e pagamento?",
-        a: "In sicurezza tramite Stripe. Clicchi un pulsante, paghi con carta, Klarna o un altro metodo di pagamento e subito dopo ricevi via e-mail l'invito alla community medIQ lab su Skool. L'abbonamento si può disdire ogni mese, ad esempio tramite “Disdici i contratti qui” in fondo a ogni pagina.",
+        a: "In sicurezza tramite Stripe. Clicchi un pulsante, paghi con carta, Klarna o un altro metodo di pagamento e subito dopo ricevi via e-mail l'invito alla community medIQ lab su Skool. Scegli tra una durata minima di 12 mesi ({monthlyYear} al mese) e di 3 mesi ({monthly} al mese), dopo l'abbonamento si può disdire ogni mese. Puoi disdire in qualsiasi momento tramite “Disdici i contratti qui” in fondo a ogni pagina, con effetto al più presto alla fine della durata minima.",
       },
     ],
     all: "Tutte le domande & risposte",
@@ -307,7 +310,7 @@ export const it: Dict = {
     eyebrow: "medIQ lab",
     title: "Studia in modo più intelligente da oggi, *non più duro.*",
     subtitle: "Ogni semestre che metti al sicuro ora è tempo e denaro che non perdi. Entra nella community medIQ lab e costruisci il tuo sistema di studio con workshop, eventi live settimanali e schemi.",
-    note: "Pagamento sicuro tramite Stripe · {monthly} al mese, tutto incluso · nessun costo nascosto",
+    note: "Pagamento sicuro tramite Stripe · da {monthlyYear} al mese, tutto incluso · nessun costo nascosto",
     secondary: "Programma & prezzi",
   },
 
@@ -355,11 +358,11 @@ export const it: Dict = {
       ],
       cost: [
         "Comprensibile, è il modo più costoso di perdere tempo.",
-        "Un anno di ripetizione in un'università privata o all'estero può costare facilmente {lost}. medIQ lab costa {monthly} al mese ed è pensato per risparmiarti proprio questo.",
+        "Un anno di ripetizione in un'università privata o all'estero può costare facilmente {lost}. medIQ lab costa da {monthlyYear} al mese ed è pensato per risparmiarti proprio questo.",
       ],
       price: [
-        "Un prezzo, tutto incluso:",
-        "{monthly} al mese. Community e tutti i workshop sono inclusi.",
+        "Due durate, tutto incluso:",
+        "{monthlyYear} al mese con durata minima di 12 mesi o {monthly} al mese con 3 mesi, poi disdetta mensile. Community e tutti i workshop sono inclusi.",
         "In più: serie video, eventi live settimanali, conferenze di medici, simulazioni d'esame, download e app IA.",
         "Il pagamento avviene in sicurezza tramite Stripe e ricevi l'accesso alla community via e-mail. Se vuoi, puoi aggiungere la creazione del tuo piano di studio personale a {lernplan}.",
       ],
@@ -482,14 +485,14 @@ export const it: Dict = {
     ],
     pricing: {
       eyebrow: "Come entrare",
-      title: "Un prezzo, tutto incluso",
+      title: "Due durate, tutto incluso",
       subtitle: "Un abbonamento con tutto ciò di cui hai bisogno: community e tutti i workshop inclusi. Pagamento sicuro tramite Stripe, la community è su Skool.",
       imgAlt: "Gruppo di studenti in conversazione",
       badge: "Tutto incluso",
       plan: "Abbonamento",
       blurb: "Il tuo sistema completo, mese dopo mese. Community e tutti i workshop sono inclusi.",
       per: "/ mese",
-      billing: "Pagamento mensile, disdetta mensile, sicuro tramite Stripe.",
+      billing: "Pagamento mensile, disdetta mensile dopo la durata minima, sicuro tramite Stripe.",
       compare: "Per confronto: un solo semestre perso può costare facilmente molto di più in affitto, spese di vita e tempo perso. In un'università privata o all'estero un anno di ripetizione può costare facilmente {lost} in più. L'abbonamento si ripaga già se ti risparmia un solo semestre perso.",
       included: [
         "Accesso alla community medIQ lab su Skool",
@@ -502,7 +505,7 @@ export const it: Dict = {
         "Planner del semestre, schemi & guida all'esame",
         "La nostra app di studio con IA",
       ],
-      ctaNote: "Disdetta mensile · sicuro tramite Stripe · tutto incluso",
+      ctaNote: "Disdetta mensile dopo la durata minima · sicuro tramite Stripe · tutto incluso",
       note: "Nota: il pagamento avviene in sicurezza tramite Stripe. Subito dopo ricevi via e-mail l'invito alla community su Skool, dove trovi tutti i contenuti.",
     },
     cta: {
@@ -630,7 +633,7 @@ export const it: Dict = {
       },
       {
         q: "Quanto costa l'abbonamento?",
-        a: "{monthly} al mese, tutto incluso: community, serie di workshop, serie video, eventi live settimanali come Study Together e Community Café, conferenze, simulazioni d'esame, download e app IA. Non ci sono costi nascosti. Se vuoi, puoi aggiungere la creazione del tuo piano di studio personale a {lernplan}. Trovi tutti i formati nel dettaglio nel [programma dell'abbonamento](/it/programm/).",
+        a: "Scegli tra due durate: {monthlyYear} al mese con durata minima di 12 mesi o {monthly} al mese con 3 mesi, poi disdetta mensile. Tutto incluso: community, serie di workshop, serie video, eventi live settimanali come Study Together e Community Café, conferenze, simulazioni d'esame, download e app IA. Non ci sono costi nascosti. Se vuoi, puoi aggiungere la creazione del tuo piano di studio personale a {lernplan}. Trovi tutti i formati nel dettaglio nel [programma dell'abbonamento](/it/programm/).",
       },
       {
         q: "Ci sono sconti?",
@@ -642,7 +645,7 @@ export const it: Dict = {
       },
       {
         q: "Come funzionano iscrizione e pagamento?",
-        a: "Il pagamento avviene in sicurezza tramite Stripe. Clicchi uno dei pulsanti, paghi con carta, Klarna o un altro metodo di pagamento e subito dopo ricevi via e-mail l'invito alla community medIQ lab su Skool. L'abbonamento si può disdire ogni mese, ad esempio tramite “Disdici i contratti qui” in fondo a ogni pagina.",
+        a: "Il pagamento avviene in sicurezza tramite Stripe. Clicchi uno dei pulsanti, paghi con carta, Klarna o un altro metodo di pagamento e subito dopo ricevi via e-mail l'invito alla community medIQ lab su Skool. Scegli tra una durata minima di 12 mesi ({monthlyYear} al mese) e di 3 mesi ({monthly} al mese), dopo l'abbonamento si può disdire ogni mese. Puoi disdire in qualsiasi momento tramite “Disdici i contratti qui” in fondo a ogni pagina, con effetto al più presto alla fine della durata minima.",
       },
     ],
     cta: {
@@ -690,7 +693,7 @@ export const it: Dict = {
     intro: {
       eyebrow: "Disdetta",
       title: "Disdici i contratti *qui.*",
-      lead: "Qui puoi disdire l'abbonamento alla community medIQ lab o all'app di studio con IA. Compila i campi e clicca su “Disdici ora”. Ti confermiamo la ricezione via e-mail.",
+      lead: "Qui puoi disdire l'abbonamento alla community medIQ lab o all'app di studio con IA. Compila i campi e clicca su “Disdici ora”. Ti confermiamo la ricezione via e-mail. Se hai scelto una durata minima, l'abbonamento termina al più presto alla sua scadenza, poi alla fine del mese in corso.",
     },
     form: {
       title: "La tua disdetta",
@@ -716,6 +719,7 @@ export const it: Dict = {
     mail: {
       hello: "Ciao",
       intro: "ti confermiamo la ricezione della tua disdetta presso medIQ lab.",
+      term: "Importante: se l'abbonamento è ancora nella durata minima, termina al più presto alla sua scadenza. Ti confermeremo la data di fine esatta via e-mail.",
       received: "Ricevuta il",
       contract: "Contratto",
       type: "Tipo di disdetta",
@@ -854,7 +858,7 @@ export const it: Dict = {
           cta: "Prenota un appuntamento",
         },
         {
-          price: "{monthly} / mese",
+          price: "da {monthlyYear} / mese",
           title: "Community medIQ lab",
           duration: "",
           body: "Workshop, eventi live, schemi e scambio con altri studenti di medicina su Skool.",
@@ -880,5 +884,25 @@ export const it: Dict = {
     a2: ". Diritto di recesso: ",
     wr: "informativa sul recesso",
     a3: ".",
+  },
+
+  /** Laufzeiten der Mitgliedschaft (Preis-Karten, seit 06.12.2026) */
+  plans: {
+    per: "/ mese",
+    after: "Poi disdetta mensile",
+    jahr: {
+      name: "12 mesi",
+      badge: "60 € in meno all'anno",
+      term: "Durata minima 12 mesi",
+      total: "{total} per i primi 12 mesi",
+      cta: "Scegli 12 mesi",
+    },
+    flex: {
+      name: "3 mesi",
+      badge: "",
+      term: "Durata minima 3 mesi",
+      total: "{total} per i primi 3 mesi",
+      cta: "Scegli 3 mesi",
+    },
   },
 };

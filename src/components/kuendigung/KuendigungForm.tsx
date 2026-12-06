@@ -12,7 +12,7 @@ type T = {
   reason: string; reasonHint: string; date: string; dateNext: string; dateCustom: string; dateLabel: string;
   submit: string; note: string;
 };
-type Mail = { hello: string; intro: string; received: string; contract: string; type: string; date: string; reason: string; email: string; questions: string; regards: string; team: string; company: string };
+type Mail = { hello: string; intro: string; term: string; received: string; contract: string; type: string; date: string; reason: string; email: string; questions: string; regards: string; team: string; company: string };
 
 const input =
   "w-full rounded-card border border-line-strong bg-paper-light px-4 py-3 text-ink placeholder:text-ink-mute transition-colors focus:border-petrol-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-copper-500 focus-visible:ring-offset-2 focus-visible:ring-offset-paper";
@@ -36,7 +36,7 @@ export function KuendigungForm({ t, m, lang, locale, action }: { t: T; m: Mail; 
       `${m.hello} ${zeile("name")},`, "", m.intro, "",
       `${m.received}: ${eingang}`, `${m.contract}: ${zeile("vertrag")}`, `${m.type}: ${zeile("art")}`,
       `${m.date}: ${zum}`, ...(zeile("grund") ? [`${m.reason}: ${zeile("grund")}`] : []), `${m.email}: ${zeile("email")}`,
-      "", m.questions, "", m.regards, m.team, "", m.company,
+      "", m.term, "", m.questions, "", m.regards, m.team, "", m.company,
     ].join("\n");
     const feld = form.querySelector<HTMLInputElement>('input[name="bestaetigung"]');
     if (feld) feld.value = text;

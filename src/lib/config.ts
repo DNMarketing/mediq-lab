@@ -7,12 +7,20 @@
 export const SKOOL_URL = "https://www.skool.com/med-iq-lab-9744/about";
 
 /**
- * Alle Kauf-/Beitritts-CTAs: Stripe-Zahlungslink „medIQ lab Community“, 34,99 € im Monat
- * (Stripe-Konto medIQ Lab by schlenker advisory, Preis price_1UjfwjE0hwgqnsaPU0docA5v,
- * angelegt 06.12.2026). Nach der Zahlung lädt der Zap „medIQ lab: Stripe-Kauf zu
- * Skool-Zugang“ (Zapier-Konto von Hannah) die Person automatisch in die Skool-Gruppe ein.
+ * Mitgliedschaft „medIQ lab Community“ in zwei Laufzeiten (seit 06.12.2026, Entscheidung Noah),
+ * Stripe-Konto „medIQ Lab by schlenker advisory“, je ein eigenes Produkt und ein eigener Zahlungslink:
+ * - jahr: 29,99 € im Monat, Mindestlaufzeit 12 Monate (Link plink_1UjiYWE0hwgqnsaPnKoyEcjd)
+ * - flex: 34,99 € im Monat, Mindestlaufzeit 3 Monate (Produkt prod_VlCLHbUdhAK1eF,
+ *   Preis price_1UjfwjE0hwgqnsaPU0docA5v, Link plink_1Ujfy7E0hwgqnsaPfNwrt9wI)
+ * Danach jeweils monatlich kündbar. Laufzeit, Gesamtbetrag und AGB-Hinweis stehen im Produktnamen
+ * und in der Produktbeschreibung, die Stripe auf der Bezahlseite zeigt. Nach jedem Kauf lädt der Zap
+ * „medIQ lab: Stripe-Kauf zu Skool-Zugang“ (Zapier-Konto von Hannah) in die Skool-Gruppe ein.
+ * Allgemeine „Jetzt Platz sichern“-Buttons führen zur Auswahl (joinHref in lib/join.ts).
  */
-export const JOIN_URL = "https://buy.stripe.com/9B6aEX7Dd6jmbVQ4QS7Vm03";
+export const PLAN_URLS = {
+  jahr: "https://buy.stripe.com/dRm5kD4r14begc66Z07Vm05",
+  flex: "https://buy.stripe.com/9B6aEX7Dd6jmbVQ4QS7Vm03",
+} as const;
 
 /** Instagram-Profil der Marke (Footer-Link, sameAs in JSON-LD). */
 export const INSTAGRAM_URL = "https://www.instagram.com/mediq.lab/";
@@ -31,11 +39,12 @@ export const NAV_LINKS = [
 ] as const;
 
 /**
- * Preis der Mitgliedschaft: 34,99 € im Monat (lt. Kunde, E-Mail vom 13.11.2026), Zahlung über Stripe.
- * Ersetzt das frühere Jahresmodell (399 €). Anzeige-Texte stehen in `money` der Wörterbücher.
+ * Preise der Mitgliedschaft: 29,99 € im Monat bei 12 Monaten, 34,99 € im Monat bei 3 Monaten
+ * Mindestlaufzeit (seit 06.12.2026). Anzeige-Texte stehen in `money` und `plans` der Wörterbücher.
  */
 export const PRICING = {
   monthly: "34.99",
+  monthlyYear: "29.99",
   lernplan: "49",
 } as const;
 

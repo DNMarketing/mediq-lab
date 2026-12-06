@@ -1,7 +1,8 @@
 "use client";
 
 import { m, useReducedMotion } from "framer-motion";
-import { calLinks, JOIN_URL } from "@/lib/config";
+import { calLinks } from "@/lib/config";
+import { joinHref } from "@/lib/join";
 import { FOUNDERS_PHOTO } from "@/lib/images";
 import { fill, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
@@ -141,7 +142,7 @@ export function Hero({
                 {common.infoCall}
                 <MedIcon name="arrowRight" className="h-4 w-4" />
               </CTAButton>
-              <CTAButton href={JOIN_URL} variant="secondary" size="lg">
+              <CTAButton href={joinHref(lang)} variant="secondary" size="lg" external={false}>
                 {common.join}
                 <MedIcon name="arrowRight" className="h-4 w-4" />
               </CTAButton>

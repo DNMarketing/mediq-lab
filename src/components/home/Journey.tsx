@@ -1,4 +1,5 @@
-import { calLinks, JOIN_URL } from "@/lib/config";
+import { calLinks } from "@/lib/config";
+import { joinHref } from "@/lib/join";
 import { cn } from "@/lib/cn";
 import { fill, type Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/de";
@@ -86,7 +87,7 @@ export function Journey({ lang, t, money }: { lang: Locale; t: Dict["journey"]; 
                   {fill(s.meta, money)}
                 </p>
                 <div className="mt-3 flex flex-wrap content-start gap-x-5 lg:mt-5 lg:gap-y-2">
-                  <a href={meta.link === "skool" ? JOIN_URL : cal.info} target="_blank" rel="noopener noreferrer" className={cn(link, "text-petrol-700 hover:text-copper-600")}>
+                  <a href={meta.link === "skool" ? joinHref(lang) : cal.info} {...(meta.link === "skool" ? {} : { target: "_blank", rel: "noopener noreferrer" })} className={cn(link, "text-petrol-700 hover:text-copper-600")}>
                     {s.cta}
                     <MedIcon name="arrowRight" className="h-4 w-4" />
                   </a>

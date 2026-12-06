@@ -1,4 +1,4 @@
-import { JOIN_URL } from "@/lib/config";
+import { joinHref } from "@/lib/join";
 import { fill, localeHref, type Locale } from "@/i18n/config";
 import { getDict, Rich } from "@/i18n";
 import { pageMetadata } from "@/lib/seo";
@@ -40,7 +40,7 @@ export function ProgrammView({ lang }: { lang: Locale }) {
         visual={DnaVisual}
         actions={
           <>
-            <CTAButton href={JOIN_URL} size="lg">
+            <CTAButton href={joinHref(lang)} size="lg" external={false}>
               {d.common.join}
               <MedIcon name="arrowRight" className="h-4 w-4" />
             </CTAButton>
@@ -53,7 +53,7 @@ export function ProgrammView({ lang }: { lang: Locale }) {
 
       <VSL lang={lang} t={t.vsl} video={d.video} join={d.common.join} />
       <Modules t={t.modules} formats={t.formats} appCta={d.common.toApp} />
-      <Pricing lang={lang} t={t.pricing} money={d.money} join={d.common.join} hinweis={d.kaufHinweis} />
+      <Pricing lang={lang} t={t.pricing} money={d.money} plans={d.plans} hinweis={d.kaufHinweis} />
 
       <CTABand lang={lang} t={t.cta} note={fill(d.cta.note, d.money)} join={d.common.join} spotsLabel={spotsLabel(lang)} secondaryPath="/faq" />
     </>
